@@ -27,8 +27,7 @@ This is the open future that we're talking 'bout
 
 So baby listen close, you gonna feel this track
 Cause you know you gotta get this OpenStack
-だから、こっちで聞けよ。
-この OpenStack を手に入れたって知ってりゃこの曲を感じるだろ
+だから、こっちで聞けよ。この OpenStack を手に入れたって知ってりゃこの曲を感じるだろ
 
 Oo, ha, own your net like I'm Quantum. 
 Oo, ha, Quantum みたいにアンタのネットを手に入れろよ
@@ -56,10 +55,8 @@ Hung nodes? Double tap, STONITH.
 ※訳注：STONITH…HAクラスタでのフェールオーバ時に使用される障害系の強制切断機能
 
 Download that source code
-ソースをダウンロードして
-
 And make a contribution
-貢献しようぜ
+ソースをダウンロードして貢献しようぜ
 
 There really ain't no other
 Open source cloud solution
@@ -69,8 +66,7 @@ Thousands of developers
 and hundreds of companies
 Make OpenStack the illest thing
 in the whole IT industry
-何千人の開発者と何百の企業が
-OpenStack を IT 業界中で一番イカしたものにするぜ
+何千人の開発者と何百の企業がOpenStack を IT 業界中で一番イカしたものにするぜ
 
 So we're headed to San Diego
 For the 2012 Summit
