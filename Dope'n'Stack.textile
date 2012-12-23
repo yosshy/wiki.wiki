@@ -120,6 +120,4 @@ OpenStack, open cloud, now for everybody!
 Yeah, we're taking over the internet, the intranet, the ARPANET, the ethernet,
 the Skynet, the extranet,? darknet, Aquanet?, fishnet stockings, fish sticks,
 filet-o-fish, swordfish, go fish, BACKGAMMON.
-Yeah、俺らの会話はインターネット、イントラネット、ARPANET、イーサネット、ス
-カイネット、エクストラネット？ダークネット、アクアネット？網タイツ、魚のフ
-ライ、フィレオフィッシュ、メカジキ、go fish、バックギャモン。
+Yeah、俺らの会話はインターネット、イントラネット、ARPANET、イーサネット、スカイネット、エクストラネット？ダークネット、アクアネット？網タイツ、魚のフライ、フィレオフィッシュ、メカジキ、go fish、バックギャモン。
