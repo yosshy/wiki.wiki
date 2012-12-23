@@ -2,8 +2,8 @@
 拙訳は修正して頂いて結構ですが、基本的に意訳しているので直訳は避けて頂けるとありがたいです。
 
 ※訳注：Dope＝薬、麻薬、薬を飲む、添加する。
-※OpenStack の頭に 'd' を付けて dope'n'stack、一種のシャレ。
-※似た発音の単語を置き換えたり、韻を踏んでいるケースもあります。
+※OpenStack の頭に 'd' を付けて dope'n'stack…一種のシャレ。
+※スペルのシャレの他に、「OpenStack をインストールしてクラウドパワーを得る」というニュアンスもあるのでしょう。
 
 ***
 
@@ -51,7 +51,7 @@ Heartbeat keeps the cloud up, I own this.
 ハートビートがクラウドをずっと動かす、これが俺んだ
 
 Hung nodes? Double tap, STONITH.
-ノードをハング？ダブルタップ？STONITH（ぶっ殺せ）
+ノードをハング？ダブルタップ、STONITH（ぶっ殺せ）
 ※訳注：STONITH…HAクラスタでのフェールオーバ時に使用される障害系の強制切断機能
 
 Download that source code
@@ -66,7 +66,7 @@ Thousands of developers
 and hundreds of companies
 Make OpenStack the illest thing
 in the whole IT industry
-何千人の開発者と何百の企業がOpenStack を IT 業界中で一番イカしたものにするぜ
+何千人の開発者と何百の企業が OpenStack を IT 業界中で一番イカしたものにするぜ
 
 So we're headed to San Diego
 For the 2012 Summit
