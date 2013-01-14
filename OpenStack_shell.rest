@@ -9,16 +9,16 @@ OpenStack でも似たような事ができないかと思って少しハック�
   import code
   import rlcompleter
   import readline
-  
   import os
   from time import sleep
+  
+  import novaclient.client
+  
   
   URL = os.environ.get("OS_AUTH_URL")
   USER = os.environ.get("OS_USERNAME")
   PASS = os.environ.get("OS_PASSWORD")
   TENANT = os.environ.get("OS_TENANT_NAME")
-  
-  import novaclient.client
   
   nova = novaclient.client.Client('1.1', USER, PASS, TENANT, URL,
                                   service_type="compute",
@@ -33,6 +33,7 @@ OpenStack でも似たような事ができないかと思って少しハック�
   Volume = nova.volumes
   Snapshot = nova.volume_snapshots
   VolumeType = nova.volume_types
+  
   
   def prompt(vars, message ):
       prompt_message = message
