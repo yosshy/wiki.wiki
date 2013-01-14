@@ -103,6 +103,9 @@ readline モジュールを使用しているので、タブ補完ができま�
 インスタンスを作成するためには、Server.create() を call するのですが、引数が必要です。
 同メソッドのドキュメントを見てみましょう。
 ::
+  >>> import inspect
+  >>> inspect.getargspec(Server.create)
+  ArgSpec(args=['self', 'name', 'image', 'flavor', 'meta', 'files', 'reservation_id', 'min_count', 'max_count', 'security_groups', 'userdata', 'key_name', 'availability_zone', 'block_device_mapping', 'nics', 'scheduler_hints', 'config_drive'], varargs=None, keywords='kwargs', defaults=(None, None, None, None, None, None, None, None, None, None, None, None, None))
   >>> print(Server.create.__doc__)
   
           Create (boot) a new server.
