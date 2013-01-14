@@ -76,14 +76,59 @@ OpenStack でも似たような事ができないかと思って少しハック�
   >>> instance.status
   u'ACTIVE'
 
+インスタンスのプロパティ一覧は instance.__dict__ から得られます。
+::
+  >>> from pprint import pprint
+  >>> pprint(instance.__dict__)
+  {'OS-DCF:diskConfig': u'MANUAL',
+   'OS-EXT-SRV-ATTR:host': u'vm1',
+   'OS-EXT-SRV-ATTR:hypervisor_hostname': u'vm1',
+   'OS-EXT-SRV-ATTR:instance_name': u'instance-00000019',
+   'OS-EXT-STS:power_state': 1,
+   'OS-EXT-STS:task_state': None,
+   'OS-EXT-STS:vm_state': u'active',
+   '_info': {u'OS-DCF:diskConfig': u'MANUAL',
+             u'adminPass': u'9cVL9uCHQSJo',
+             u'id': u'14ec4945-7e12-47fd-ae68-98b40785f6dc',
+             u'links': [{u'href': u'http://vm1:8774/v1.1/12f7f653ca004d148302add754d13091/servers/14ec4945-7e12-47fd-ae68-98b40785f6dc',
+                         u'rel': u'self'},
+                        {u'href': u'http://vm1:8774/12f7f653ca004d148302add754d13091/servers/14ec4945-7e12-47fd-ae68-98b40785f6dc',
+                         u'rel': u'bookmark'}],
+             u'security_groups': [{u'name': u'default'}]},
+   '_loaded': True,
+   'accessIPv4': u'',
+   'accessIPv6': u'',
+   'addresses': {u'private': [{u'addr': u'192.168.200.2', u'version': 4}]},
+   'adminPass': u'9cVL9uCHQSJo',
+   'config_drive': u'',
+   'created': u'2013-01-14T10:19:54Z',
+   'flavor': {u'id': u'1',
+              u'links': [{u'href': u'http://vm1:8774/12f7f653ca004d148302add754d13091/flavors/1',
+                          u'rel': u'bookmark'}]},
+   'hostId': u'e672a3ae60446723cb0ce6315fae1acd00a877af791aebba91788189',
+   'id': u'14ec4945-7e12-47fd-ae68-98b40785f6dc',
+   'image': {u'id': u'a3f6425e-220c-41ce-adfd-c4a59f04b903',
+             u'links': [{u'href': u'http://vm1:8774/12f7f653ca004d148302add754d13091/images/a3f6425e-220c-41ce-adfd-c4a59f04b903',
+                         u'rel': u'bookmark'}]},
+   'key_name': u'key1',
+   'links': [{u'href': u'http://vm1:8774/v1.1/12f7f653ca004d148302add754d13091/servers/14ec4945-7e12-47fd-ae68-98b40785f6dc',
+              u'rel': u'self'},
+             {u'href': u'http://vm1:8774/12f7f653ca004d148302add754d13091/servers/14ec4945-7e12-47fd-ae68-98b40785f6dc',
+              u'rel': u'bookmark'}],
+   'manager': <novaclient.v1_1.servers.ServerManager object at 0x1426e10>,
+   'metadata': {},
+   'name': u'vm1',
+   'progress': 0,
+   'security_groups': [{u'name': u'default'}],
+   'status': u'ACTIVE',
+   'tenant_id': u'12f7f653ca004d148302add754d13091',
+   'updated': u'2013-01-14T10:20:05Z',
+   'user_id': u'1d9014aad58f4418af9d161865366713'}
+
 何個かインスタンスを増やしてみましょう。
 ::
 
-  >>> for i in range(0, 3):
-  ...     Server.create('vm2', image, flavor, key_name=key.name)
-  ...
-  <Server: vm2>
-  <Server: vm2>
+  >>> Server.create('vm2', image, flavor, key_name=key.name, min_count=3)
   <Server: vm2>
   >>> Server.list()
   [<Server: vm2>, <Server: vm2>, <Server: vm2>, <Server: vm1>]
