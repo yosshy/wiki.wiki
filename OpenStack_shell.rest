@@ -52,6 +52,11 @@ OpenStack でも似たような事ができないかと思って少しハック�
 * Server ... インスタンス
 * Flavor ... フレーバ
 * KeyPair ... キーペア
+* SecurityGroup ... セキュリティグループ
+* FloatingIp ... フローティングIP
+* Volume ... ボリューム
+* Snapshot ... スナップショット
+* VolumeType ... ボリュームタイプ
 
 使用例
 ::
