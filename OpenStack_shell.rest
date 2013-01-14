@@ -1,0 +1,82 @@
+virsh は libvirt の CUI です。
+通常は virsh list のように使いますが、単に virsh と実行するとインタラクティブシェルになります。
+OpenStack でも似たような事ができないかと思って少しハックしてみました。
+
+予めクレデンシャルファイルを読み込んで、環境変数（OS_USERNAME, OS_PASSWORD, OS_TENANT_NAME, OS_AUTH_URL）を設定しておいて下さい。
+次に、下記をファイルに保存して Python で実行して下さい。
+::
+
+  import code
+  import rlcompleter
+  import readline
+  
+  import os
+  from time import sleep
+  
+  URL = os.environ.get("OS_AUTH_URL")
+  USER = os.environ.get("OS_USERNAME")
+  PASS = os.environ.get("OS_PASSWORD")
+  TENANT = os.environ.get("OS_TENANT_NAME")
+  
+  import novaclient.client
+  
+  nova = novaclient.client.Client('1.1', USER, PASS, TENANT, URL,
+                                  service_type="compute",
+                                  no_cache=True)
+  
+  Server = nova.servers
+  Flavor = nova.flavors
+  Image = nova.images
+  KeyPair = nova.keypairs
+  SecurityGroup = nova.security_groups
+  FloatingIp = nova.floating_ips
+  Volume = nova.volumes
+  Snapshot = nova.volume_snapshots
+  VolumeType = nova.volume_types
+  
+  def prompt(vars, message ):
+      prompt_message = message
+      readline.parse_and_bind("tab: complete")
+      print prompt_message
+      shell = code.InteractiveConsole(vars)
+      return shell.interact
+  
+  p = prompt(locals(),'')
+  p()
+
+そうすると、Python のインタラクティブシェルが実行されます。
+いくつかの操作用オブジェクトが用意されています。
+
+* Image ... イメージ
+* Instance ... インスタンス
+* Flavor ... フレーバ
+* KeyPair ... キーペア
+
+使用例::
+  >>> Image.list()
+  [<Image: ubuntu-12.10>]
+  >>> Flavor.list()
+  [<Flavor: m1.tiny>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.xlarge>]
+
+何個かインスタンスを作ってみましょう。
+::
+
+  >>> flavor = Flavor.list()[0]
+  >>> image = Image.list()[0]
+  >>> key = KeyPair.list()[0]
+  >>> instance = Server.create('vm1', image, flavor, key_name=key.name)
+  >>> while instance.status == u'BUILD':
+  ...     instance.get()
+  ...     sleep(2)
+  ...
+  >>> instance.name
+  u'vm1'
+  >>> instance.status
+  u'ACTIVE'
+
+インスタンスを全部消してみましょう。
+::
+
+  >>>for i in Server.list():
+  ...    i.delete()
+
