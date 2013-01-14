@@ -58,12 +58,24 @@ OpenStack でも似たような事ができないかと思って少しハック�
 * Snapshot ... スナップショット
 * VolumeType ... ボリュームタイプ
 
-使用例
+各クラスのオブジェクトの取得方法は大きく分けて３つあります。
+
+1. <クラス>.list() の戻り値のリスト中の特定要素を添え字（[0]等）で指定する
+2. <クラス>.find() の引数に key='value' を指定する
+3. <クラス>.create() で新しく作る
+
+操作例
 ::
-  >>> Image.list()
-  [<Image: ubuntu-12.10>]
   >>> Flavor.list()
   [<Flavor: m1.tiny>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.xlarge>]
+  >>> Image.list()
+  [<Image: ubuntu-12.10>]
+  >>> Image.list()[0].id
+  u'a3f6425e-220c-41ce-adfd-c4a59f04b903'
+  >>> Image.find(id='a3f6425e-220c-41ce-adfd-c4a59f04b903')
+  <Image: ubuntu-12.10>
+  >>> Image.find(name='ubuntu-12.10')
+  <Image: ubuntu-12.10>
 
 readline モジュールを使用しているので、タブ補完ができます。
 ::
@@ -125,23 +137,6 @@ readline モジュールを使用しているので、タブ補完ができま�
                               either boolean, or volume-id
 
 第一引数はインスタンス名（文字列）、第二引数は Image クラス、第三引数 Flavor クラス、その他はキーバリュー型引数という事になります。
-
-Image クラスと Flavor クラスの取得方法は大きく分けて３つあります。
-
-1. <クラス>.list() の戻り値のリスト中の特定要素を添え字（[0]等）で指定する
-2. <クラス>.find() の引数に key='value' を指定する
-3. <クラス>.create() で新しく作る
-
-操作例
-::
-  >>> Image.list()
-  [<Image: ubuntu-12.10>]
-  >>> Image.list()[0].id
-  u'a3f6425e-220c-41ce-adfd-c4a59f04b903'
-  >>> Image.find(id='a3f6425e-220c-41ce-adfd-c4a59f04b903')
-  <Image: ubuntu-12.10>
-  >>> Image.find(name='ubuntu-12.10')
-  <Image: ubuntu-12.10>
 
 インスタンスを作ってみましょう。
 ::
