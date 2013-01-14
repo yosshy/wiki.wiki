@@ -58,7 +58,7 @@ OpenStack でも似たような事ができないかと思って少しハック�
   >>> Flavor.list()
   [<Flavor: m1.tiny>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.xlarge>]
 
-何個かインスタンスを作ってみましょう。
+インスタンスを作ってみましょう。
 ::
 
   >>> flavor = Flavor.list()[0]
@@ -73,6 +73,18 @@ OpenStack でも似たような事ができないかと思って少しハック�
   u'vm1'
   >>> instance.status
   u'ACTIVE'
+
+何個かインスタンスを増やしてみましょう。
+::
+
+  >>> for i in range(0, 3):
+  ...     Server.create('vm2', image, flavor, key_name=key.name)
+  ...
+  <Server: vm2>
+  <Server: vm2>
+  <Server: vm2>
+  >>> Server.list()
+  [<Server: vm2>, <Server: vm2>, <Server: vm2>, <Server: vm1>]
 
 インスタンスを全部消してみましょう。
 ::
