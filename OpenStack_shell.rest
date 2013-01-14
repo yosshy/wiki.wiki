@@ -52,7 +52,8 @@ OpenStack でも似たような事ができないかと思って少しハック�
 * Flavor ... フレーバ
 * KeyPair ... キーペア
 
-使用例::
+使用例
+::
   >>> Image.list()
   [<Image: ubuntu-12.10>]
   >>> Flavor.list()
