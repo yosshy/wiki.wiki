@@ -66,47 +66,40 @@ OpenStack でも似たような事ができないかと思って少しハック�
   [<Flavor: m1.tiny>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.xlarge>]
 
 インスタンスを作成するためには、Server.create() を call するのですが、引数が必要です。
-実際に呼ばれる novaclient.v1_1.servers.ServerManager.create() を見てみましょう。
+同メソッドのドキュメントを見てみましょう。
 ::
-    def create(self, name, image, flavor, meta=None, files=None,
-               reservation_id=None, min_count=None,
-               max_count=None, security_groups=None, userdata=None,
-               key_name=None, availability_zone=None,
-               block_device_mapping=None, nics=None, scheduler_hints=None,
-               config_drive=None, **kwargs):
-        # TODO: (anthony) indicate in doc string if param is an extension
-        # and/or optional
-        """
-        Create (boot) a new server.
-
-        :param name: Something to name the server.
-        :param image: The :class:`Image` to boot with.
-        :param flavor: The :class:`Flavor` to boot onto.
-        :param meta: A dict of arbitrary key/value metadata to store for this
-                     server. A maximum of five entries is allowed, and both
-                     keys and values must be 255 characters or less.
-        :param files: A dict of files to overrwrite on the server upon boot.
-                      Keys are file names (i.e. ``/etc/passwd``) and values
-                      are the file contents (either as a string or as a
-                      file-like object). A maximum of five entries is allowed,
-                      and each file must be 10k or less.
-        :param userdata: user data to pass to be exposed by the metadata
-                      server this can be a file type object as well or a
-                      string.
-        :param reservation_id: a UUID for the set of servers being requested.
-        :param key_name: (optional extension) name of previously created
-                      keypair to inject into the instance.
-        :param availability_zone: Name of the availability zone for instance
-                                  placement.
-        :param block_device_mapping: (optional extension) A dict of block
-                      device mappings for this server.
-        :param nics:  (optional extension) an ordered list of nics to be
-                      added to this server, with information about
-                      connected networks, fixed ips, port etc.
-        :param scheduler_hints: (optional extension) arbitrary key-value pairs
-                            specified by the client to help boot an instance
-        :param config_drive: (optional extension) value for config drive
-                            either boolean, or volume-id
+  >>> print(Server.create.__doc__)
+  
+          Create (boot) a new server.
+  
+          :param name: Something to name the server.
+          :param image: The :class:`Image` to boot with.
+          :param flavor: The :class:`Flavor` to boot onto.
+          :param meta: A dict of arbitrary key/value metadata to store for this
+                       server. A maximum of five entries is allowed, and both
+                       keys and values must be 255 characters or less.
+          :param files: A dict of files to overrwrite on the server upon boot.
+                        Keys are file names (i.e. ``/etc/passwd``) and values
+                        are the file contents (either as a string or as a
+                        file-like object). A maximum of five entries is allowed,
+                        and each file must be 10k or less.
+          :param userdata: user data to pass to be exposed by the metadata
+                        server this can be a file type object as well or a
+                        string.
+          :param reservation_id: a UUID for the set of servers being requested.
+          :param key_name: (optional extension) name of previously created
+                        keypair to inject into the instance.
+          :param availability_zone: Name of the availability zone for instance
+                                    placement.
+          :param block_device_mapping: (optional extension) A dict of block
+                        device mappings for this server.
+          :param nics:  (optional extension) an ordered list of nics to be
+                        added to this server, with information about
+                        connected networks, fixed ips, port etc.
+          :param scheduler_hints: (optional extension) arbitrary key-value pairs
+                              specified by the client to help boot an instance
+          :param config_drive: (optional extension) value for config drive
+                              either boolean, or volume-id
 
 第一引数はインスタンス名（文字列）、第二引数は Image クラス、第三引数 Flavor クラス、その他はキーバリュー型引数という事になります。
 
