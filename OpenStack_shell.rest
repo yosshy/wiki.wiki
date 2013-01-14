@@ -104,8 +104,8 @@ readline モジュールを使用しているので、タブ補完ができま�
 同メソッドのドキュメントを見てみましょう。
 ::
   >>> import inspect
-  >>> inspect.getargspec(Server.create)
-  ArgSpec(args=['self', 'name', 'image', 'flavor', 'meta', 'files', 'reservation_id', 'min_count', 'max_count', 'security_groups', 'userdata', 'key_name', 'availability_zone', 'block_device_mapping', 'nics', 'scheduler_hints', 'config_drive'], varargs=None, keywords='kwargs', defaults=(None, None, None, None, None, None, None, None, None, None, None, None, None))
+  >>> inspect.getargspec(Server.create).args
+  ['self', 'name', 'image', 'flavor', 'meta', 'files', 'reservation_id', 'min_count', 'max_count', 'security_groups', 'userdata', 'key_name', 'availability_zone', 'block_device_mapping', 'nics', 'scheduler_hints', 'config_drive']
   >>> print(Server.create.__doc__)
   
           Create (boot) a new server.
@@ -139,7 +139,7 @@ readline モジュールを使用しているので、タブ補完ができま�
           :param config_drive: (optional extension) value for config drive
                               either boolean, or volume-id
 
-第一引数はインスタンス名（文字列）、第二引数は Image クラス、第三引数 Flavor クラス、その他はキーバリュー型引数という事になります。
+ここからはよく分かりませんが、実体である novaclient/v1_1/servers.py の ServerManager.create() を見ると、第一引数はインスタンス名（文字列）、第二引数は Image クラス、第三引数 Flavor クラス、その他はキーバリュー型引数（省略可能）という事になります。
 
 インスタンスを作ってみましょう。
 ::
