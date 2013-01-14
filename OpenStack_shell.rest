@@ -65,6 +65,29 @@ OpenStack でも似たような事ができないかと思って少しハック�
   >>> Flavor.list()
   [<Flavor: m1.tiny>, <Flavor: m1.small>, <Flavor: m1.medium>, <Flavor: m1.large>, <Flavor: m1.xlarge>]
 
+readline モジュールを使用しているので、タブ補完ができます。
+::
+  >>> Image.    ←ここで[Tab]キーを２回押す
+  Image.__class__(                  Image._delete(
+  Image.__delattr__(                Image._get(
+  Image.__dict__                    Image._hooks_map
+  Image.__doc__                     Image._list(
+  Image.__format__(                 Image._update(
+  Image.__getattribute__(           Image.add_hook(
+  Image.__hash__(                   Image.api
+  Image.__init__(                   Image.completion_cache(
+  Image.__module__                  Image.delete(
+  Image.__new__(                    Image.delete_meta(
+  Image.__reduce__(                 Image.find(
+  Image.__reduce_ex__(              Image.findall(
+  Image.__repr__(                   Image.get(
+  Image.__setattr__(                Image.list(
+  Image.__sizeof__(                 Image.resource_class(
+  Image.__str__(                    Image.run_hooks(
+  Image.__subclasshook__(           Image.set_meta(
+  Image.__weakref__                 Image.write_to_completion_cache(
+  Image._create(
+
 インスタンスを作成するためには、Server.create() を call するのですが、引数が必要です。
 同メソッドのドキュメントを見てみましょう。
 ::
