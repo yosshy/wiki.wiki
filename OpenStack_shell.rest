@@ -89,6 +89,11 @@ OpenStack でも似たような事ができないかと思って少しハック�
 インスタンスを全部消してみましょう。
 ::
 
-  >>>for i in Server.list():
-  ...    i.delete()
-
+  >>> for i in Server.list():
+  ...     i.delete()
+  ...
+  >>> while Server.list():
+  ...     sleep(2)
+  ...
+  >>> Server.list()
+  []
