@@ -5,11 +5,14 @@
 ## ログ一覧表示
 ![スクリーンショット１](https://raw.github.com/yosshy/logcas/master/screenshots/log_index.png)
 
-## リクエスト別ログ一覧表示
+## リクエスト一覧表示
 ![スクリーンショット２](https://raw.github.com/yosshy/logcas/master/screenshots/archived_request_index.png)
 
+## 特定リクエストのログ一覧表示
+![スクリーンショット３](https://raw.github.com/yosshy/logcas/master/screenshots/request_show.png)
+
 ## 個別ログ詳細表示
-![スクリーンショット３](https://raw.github.com/yosshy/logcas/master/screenshots/log_show.png)
+![スクリーンショット４](https://raw.github.com/yosshy/logcas/master/screenshots/log_show.png)
 
 似たようなシステムとして Fluentd/LogStach + ElasticSearch + Kibana の組み合わせがありますが、LogCAS は Nova/Cinder のログ解析に特化した分、扱いやすいシステムに仕上がっています。
 
