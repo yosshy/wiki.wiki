@@ -76,7 +76,7 @@ o はクレデンシャルで定義されたユーザの操作オブジェクト
 
     image = o1.Image.find(name=IMAGE)
 
-キーペアも同様に。
+キーペアは新しく作りましょうか。
 
     keypair = o1.Keypair.create(TEST_NAME)
 
