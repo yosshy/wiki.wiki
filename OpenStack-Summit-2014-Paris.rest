@@ -1,0 +1,103 @@
+※本稿は「OpenStack (２枚目） Advent Calendar 2014」 12/4分です
+
+去る 11/3〜7 にパリで開催された「OpenStack Summit 2014 Paris」に参加してきました。
+
+300近い一般セッション＋開発者サミットを１人でカバーする事は不可能です。開発系の話は同僚達に任せ、私は主にキーノート、運用系、製品系、コミュニティ系セッションに参加、またマーケットプレイス（各社の展示ブース）を調査しました。
+
+
+キーノートセッション
+--------------------
+
+元々ソフトウェア業界のイベントのキーノートセッションは、「このソフトウェアの将来性がこんなにあるんだよ」と業界にアピールする為のものです。このため、今後の方向性もさることながら、「どこの誰がどれぐらい使っている」という点が重視されます。
+
+今回のキーノートで紹介された事例は以下の通りです。
+
+* BBVA Bank		（個人的には存じません）
+* BMW  			（もちろん知っていますが、私は製品を持ってはいません）
+* Time Warner Cable	（Time Warner は存じています）
+* CERN	      		（よく知っています。映画のネタにもなりました）
+* Expedia		（知っていますが、個人的には使ったことがありません）
+* Tapjoy		（個人的には存じません）
+
+BMW のように日本でもよく知られた世界企業が事例に登場した事は、マーケット的にはインパクトがあるでしょう。国内外の自動車メーカーも続くかも知れません。
+
+ただ、BMW のプレゼンター、Dr Stefan Lenz 氏は OpenStack 開発コミュニティに１つ注文をしていきました。
+
+  **"[for] industry grade, we need more stability in the future"**
+    （工業用には、将来更なる安定性が求められる）
+
+「安定性」は今回の OpenStack サミットの隠れたキーワードだったと思います。もちろん、一般論として OpenStack は現状でも十分に実用可能です。
+
+
+運用系セッション
+----------------
+
+本当は色々な運用セッションを巡りたかったのですが、あまり叶いませんでした。
+
+* | Upgrading in Place from Grizzly to Icehouse: A Cautionary Tale
+  | 本番環境の Grizzly→Icehouse アップグレードを１人が２週間でやったという話を聞きましたが、具体的な情報が少なくてちょっと残念でした。
+
+* | Scaling Ironic
+  | Rackspace の方のセッションだったのですが… Rackers のプレゼンって日本で言う「高橋メソッド」が多いんですよ。面白いんですがプレゼン画面の資料化は難しいです。
+
+
+製品系セッション
+----------------
+
+* | Introduction to OpenStack for VMware Administrators
+  | VMware 社の OpenStack ソリューション紹介。流石によく出来ています。
+
+* | Huawei SoftCOM, Reshape the Future Way of Telco Industry Based on OpenStack
+  | 中国の通信機器ベンダー、Huawei の SDN 製品の紹介。基盤に OpenStack を活用しています。
+  | Huawei は OpenStack にかなり注力しているようで、今回のサミットの最上位スポンサーの１つでした。独自の OpenStack インストーラ「Compass」の他に、マルチDC統合用 OpenStack プロキシ「OpenStack Cascading」を開発しており、後者のセッションは廊下に人が溢れる程の盛況でした。Nova Cells の先行きが不透明な中、今後が期待されます。
+
+* | Build Your Own Disaster? The Safe Way to Make Ceph Storage Enterprise Ready!
+  | 富士通のストレージ製品「ETERNUS CD10000」紹介半分、Ceph 解説半分といったところでした。同社は分散ファイルシステム Lustre の開発にも参加していた経緯があるので、今後の Ceph 開発への貢献に期待しています。
+
+
+コミュニティ系セッション
+------------------------
+
+* | Meet the OpenStack Ambassadors
+  | 一応私も OpenStack アンバサダー（Foundation 公式エバンジェリスト）なので、パネラーの１人として登壇し、日本の OpenStack コミュニティ（＝日本 OpenStack ユーザ会）の現状と課題について紹介しました。
+
+* | User Group Panel: India, Japan, China
+  | OpenStack コミュニティの規模が大きい日中印３カ国のコミュニティ活動について紹介。同じく日本の OpenStack アンバサダーである長谷川氏が登壇し、日本におけるコミュニティの活動内容や OpenStack Days、そして来年秋の OpenStack Summit 2015 Tokyo について紹介しました。
+
+今回 OpenStack コミュニティセッション会場は閑散としていました。香港サミットは東南アジアでの開催だったため、周辺国からの参加者が多かったのですが、欧州での開催だった為か、それとも OpenStack のビジネス化が急速に進んでいる為か。いずれにせよ今後のコミュニティ活動方針について再検討が必要なのかも知れません。
+
+
+マーケットプレイス(展示ブース)
+------------------------------
+
+前回のアトランタサミットでは Red Hat、Canonical、SUSE、Mirantis、eNovance 等のブース別パートナーシップ調査・比較し、OpenStack では後発の Red Hat の OpenStack パートナーシップにおける巻き返しをレポートしました。
+
+今回はというと…
+
+   **【悲報】Red Hat がパートナーシップ表示を大手ブースに限定**
+
+３日目の午前中にブース会場を２周した私の時間を返して下さい。> Red Hat さん
+拙い英語で各社のブースにてパートナーシップについてヒアリングしたのですが、折角のメモを現地に置いてきてしまいました。（泣）
+
+仕方ないので、各社の OpenStack 参加状況は一般セッションの登壇回数から算出しました。
+
+* 20以上：Rackspace, HP, Red Hat
+* 10台半ば：Intel, Huawei, IBM, Mirantis
+
+ざっとこんな具合です。
+
+最後に
+------
+
+あまり大した報告にはなりませんでしたが、何はともあれ OpenStack 業界は絶好調、開発コミュニティは非常に活発です。
+４、５日目は OpenStack デザインサミットに参加しました。あの熱気を皆さんに伝える手段がないのが残念です。
+
+おまけ
+------
+
+OpenStack サミットの Cloudbase 社のブースに毎回こういうロボット的な物が出てきます。
+
+Cloudbase 社ブースの写真
+https://twitter.com/Emad_Younis/status/530128366406733824/photo/1
+
+以前より気になっていたのですが、今回「これは一体何？」と聞いてみたところ、「Ironic のデモをやっているんだけど、Intel NUC マシンはリモートで電源を ON/OFF する機構がない。仕方ないのでレゴで作った」との事でした。
