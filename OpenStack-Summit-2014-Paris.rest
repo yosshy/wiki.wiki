@@ -1,4 +1,4 @@
-※本稿は「OpenStack (２枚目） Advent Calendar 2014」 12/4分です
+※本稿は「OpenStack (２枚目） Advent Calendar 2014」 12/3分です
 
 去る 11/3〜7 にパリで開催された「OpenStack Summit 2014 Paris」に参加してきました。
 
@@ -8,7 +8,7 @@
 キーノートセッション
 --------------------
 
-元々ソフトウェア業界のイベントのキーノートセッションは、「このソフトウェアの将来性がこんなにあるんだよ」と業界にアピールする為のものです。このため、今後の方向性もさることながら、「どこの誰がどれぐらい使っている」という点が重視されます。
+元々ソフトウェア業界のイベントのキーノートセッションは、「このソフトウェアは将来性がこんなにあるんだよ」と業界にアピールする為のものです。このため、今後の方向性もさることながら、「どこの誰がどれぐらい使っている」という点が重視されます。
 
 今回のキーノートで紹介された事例は以下の通りです。
 
@@ -24,7 +24,7 @@ BMW のように日本でもよく知られた世界企業が事例に登場し�
 ただ、BMW のプレゼンター、Dr Stefan Lenz 氏は OpenStack 開発コミュニティに１つ注文をしていきました。
 
   **"[for] industry grade, we need more stability in the future"**
-    （工業用には、将来更なる安定性が求められる）
+    （工業用途には、将来更なる安定性が求められる）
 
 「安定性」は今回の OpenStack サミットの隠れたキーワードだったと思います。もちろん、一般論として OpenStack は現状でも十分に実用可能です。
 
@@ -34,11 +34,26 @@ BMW のように日本でもよく知られた世界企業が事例に登場し�
 
 本当は色々な運用セッションを巡りたかったのですが、あまり叶いませんでした。
 
+* | Are We Done Yet? Testing OpenStack Deployments
+  | OpenStack 環境用テストフレームワーク「Rally」の解説。元々はベンチマークツールとして出発したようですが、今では性能面を含めた OpenStack 環境の正常性確認ツールに進化しつつあります。
+
 * | Upgrading in Place from Grizzly to Icehouse: A Cautionary Tale
   | 本番環境の Grizzly→Icehouse アップグレードを１人が２週間でやったという話を聞きましたが、具体的な情報が少なくてちょっと残念でした。
 
 * | Scaling Ironic
   | Rackspace の方のセッションだったのですが… Rackers のプレゼンって日本で言う「高橋メソッド」が多いんですよ。面白いんですがプレゼン画面の資料化は難しいです。
+
+* | Design and Operation of OpenStack Cloud on 100 Physical Servers (NTT DOCOMO)
+  | NTTドコモでの OpenStack システム設計・開発詳細。当初別セッションに行っていたので、こちらは残念ながらほとんど終わりの部分しか聞けませんでした。
+
+関連OSSセッション
+-----------------
+
+* | Build a High-Performance and High-Durability Block Storage Service Based on Ceph
+  | UnitedStack による Ceph のチューニングの話。高可用化達成の為の条件や実際の設計・設定、評価結果が詳細に解説されており、非常に参考になりました。
+
+* | The Road to a OpenStack Native Application: What if VMs are Treated as Linux Processes?
+  | CTC 中島氏・金子氏、NEC 鳥居氏による RACK フレームワークの解説。Linux OS のプロセス／スレッドの概念をVMインスタンスに拡張し、一連の処理の Nova 上での分散をアプリ内から制御するという面白い取り組みでした。
 
 
 製品系セッション
@@ -49,11 +64,13 @@ BMW のように日本でもよく知られた世界企業が事例に登場し�
 
 * | Huawei SoftCOM, Reshape the Future Way of Telco Industry Based on OpenStack
   | 中国の通信機器ベンダー、Huawei の SDN 製品の紹介。基盤に OpenStack を活用しています。
-  | Huawei は OpenStack にかなり注力しているようで、今回のサミットの最上位スポンサーの１つでした。独自の OpenStack インストーラ「Compass」の他に、マルチDC統合用 OpenStack プロキシ「OpenStack Cascading」を開発しており、後者のセッションは廊下に人が溢れる程の盛況でした。Nova Cells の先行きが不透明な中、今後が期待されます。
+  | Huawei は OpenStack にかなり注力しているようで、今回のサミットの最上位スポンサーの１つでした。独自の OpenStack インストーラ「Compass」の他に、マルチDC統合用 OpenStack プロキシ「OpenStack Cascading」を開発しており、後者のセッションは廊下に人が溢れる程の盛況でした。Neutron に対応していない Nova Cells の先行きが不透明な中、Cascading の今後の発展に期待しています。
 
 * | Build Your Own Disaster? The Safe Way to Make Ceph Storage Enterprise Ready!
   | 富士通のストレージ製品「ETERNUS CD10000」紹介半分、Ceph 解説半分といったところでした。同社は分散ファイルシステム Lustre の開発にも参加していた経緯があるので、今後の Ceph 開発への貢献に期待しています。
 
+* | Beyond Horizon: Open Source Management On the Go for OpenStack and the Rest of Your Computing Infrastructure
+  | クラウドのセルフサービスポータル「Mist.io」の紹介。クラウド用クライアントライブラリに LibCloud を使っており、１つのポータルで複数リージョン／複数種類の IaaS サービスのユーザ操作を洗練された REST API + WebUI で実現します。現時点でも非常に優秀なソリューションですが、今後は Scalr のような自動運転にも対応する予定。
 
 コミュニティ系セッション
 ------------------------
