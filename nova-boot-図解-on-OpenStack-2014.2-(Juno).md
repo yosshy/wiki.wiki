@@ -1,0 +1,1 @@
+![nova boot シーケンス図](image/boot.png)
