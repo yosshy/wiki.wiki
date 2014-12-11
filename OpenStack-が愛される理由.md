@@ -18,7 +18,8 @@
 
 一方、GNU/Linux は未熟な OS でした。Linus Torvalds の趣味の延長として誕生した Linux カーネルに、次世代 UNIX を模索する GNU プロジェクトのツール群をプラスした Linux ディストリビューションが乱立していました。いわば寄せ集めだったのです。
 
-しかし、GNU/Linux は成功しました。もちろん乱立した Linux ディストリビューションのほとんどは姿を消していきましたが、一方で Red Hat Enterprise Linux は商用 UNIX のマーケットを侵食し、Ubuntu Linux はクラウド時代のデフォルトOSの地位を確立しました。一方、Linux カーネルに全く新しいユーザランドを組み合わせた Android はスマートフォン等の組み込み市場で大きなシェアを獲得しました。
+しかし、GNU/Linux は成功しました。もちろん乱立した Linux ディストリビューションのほとんどは姿を消していきましたが、一方で Red Hat Enterprise Linux は商用 UNIX のマーケットを侵食し、Ubuntu Linux はクラウド時代のデフォルトOSの地位を確立しました。
+また、GNU/Linux ではないものの、Linux カーネルに全く新しいユーザランドを組み合わせた Android はスマートフォン等の組み込み市場で大きなシェアを獲得しました。
 
 同様に OpenStack も Eucalyptus、CloudStack といった他のクラウド OS と時々比較されます。Eucalyptus は大学発のベンチャーが開発母体となり、黎明期の OSS の IaaS 基盤で大きな支持を集めました。また CloudStack は元々 cloud.com というベンチャー企業の商品であり、当初より完成度の高さには定評がありました。
 
