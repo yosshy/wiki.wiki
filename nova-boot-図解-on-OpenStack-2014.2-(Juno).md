@@ -1,11 +1,15 @@
-[[続）モンキー・パ●チ]]で取ったコールトレースだと何がなんだか分からないので、シーケンス図にしてみました。
+（本稿は「OpenStack (2枚目) Advent Calendar 2014」の 12/17 分です）
+
+### はじめに
+
+「OpenStack (2枚目) Advent Calendar 2014」の 12/4 分[[続）モンキー・パ●チ]]で取ったコールトレースだと見ていて何がなんだか分からないので、シーケンス図にしてみました。
 矢印の上の「番号-番号;コード」の番号は[コールトレース](https://gist.github.com/yosshy/94473483f34dc58c8d35#file-boot-log)の行番号です。
 
 ![nova boot シーケンス図](image/boot.png)
 
 順にいくつかトピックを見て行きましょう。
 
-## nova-api からの呼出先の変更（nova-scheduler→nova-conductor)
+### nova-api からの呼出先の変更（nova-scheduler→nova-conductor)
 
 従来、VM 作成や VM 移動（マイグレーション）は、ユーザからの REST リクエストを nova-api が受け取った後、nova-api⇒nova-scheduler⇒nova-compute の順番で処理が進んでいました。nova-scheduler が VM 作成先や VM 移動先の nova-compute を選択し、その nova-compute にリクエストを転送していました。これを「nova-scheduler の proxy」と表現する事があります。
 
@@ -15,7 +19,7 @@
 
 * [Change scheduler from proxy to queryable entity](https://blueprints.launchpad.net/nova/+spec/query-scheduler)
 
-そして、Juno でようやく VM 作成が nova-api⇒nova-conductor(※)⇒nova-compute の流れになりました。nova-scheduler は nova-conductor から呼び出しという形になっています。
+そして、Juno でようやく VM 作成が nova-api⇒nova-conductor⇒nova-compute の流れになりました。nova-scheduler は nova-conductor から呼び出しという形になっています。
 
 * [Stop casting run_instance in the scheduler, query the scheduler instead](https://blueprints.launchpad.net/nova/+spec/remove-cast-to-schedule-run-instance)
 * nova-api⇒nova-conductor： `248-539;ComputeTaskManager.build_instance`
