@@ -38,7 +38,7 @@ nova-compute における VM 作成処理は、従来以下の順番で行われ
 3. VM 起動処理
 
 しかし、Neutron の処理が遅延するなど 1. に時間がかかった場合、VM 作成時間が長くなる事になります。特に 2. はベースイメージのキャッシュがない場合、Glance からのイメージファイル取得など長い時間がかかるケースがあります。
-そこで、1. を別スレッドで行う事になりました。
+そこで、Havana で 1. を別スレッドで行う機能が実装されました。
 
 * [Allocate networks in the background while building instances](https://blueprints.launchpad.net/nova/+spec/async-network-alloc)
 * `745;nova.compute.manager.ComputeManager._allocate_network_async`
@@ -53,7 +53,7 @@ nova-compute における VM 作成処理は、従来以下の順番で行われ
 
 現在の Libvirt ドライバは、作成された VM の起動状態を監視する専用のスレッドがあります。
 
-面白いことに、Nova をはじめとする OpenStack は基本的に Eventlet のグリーンスレッドを使用していますが、この Libvirt 監視スレッドだけは Linux/Glibc のネイティブスレッドを使用しています。グリーンスレッド群は単一の CPU しか使えないため、１スレッドが処理を実行している間は他のスレッドの処理が止まります。もし Libvirt の監視スレッドがグリーンスレッドだと、他のスレッドの処理中の Libvirt イベントを見逃してしまうか応答が遅くなる為、ここだけはネイティブスレッドになっているのです。
+Nova をはじめとする OpenStack は基本的に Eventlet のグリーンスレッドを使用していますが、この Libvirt 監視スレッドだけは面白いことに Linux/Glibc のネイティブスレッドを使用しています。グリーンスレッドは(昔懐かしい) non-preemptive である為、１スレッドが処理を実行している間は他のスレッドの処理が止まり、実行中のスレッドで特定の処理が実行されない限り次のスレッドに処理が移りません。もし Libvirt の監視スレッドがグリーンスレッドだと、他のスレッドの処理中の Libvirt イベントを見逃してしまうか応答が遅くなる為、preemptive なネイティブスレッドを使用しています。
 
 ### Nova外部のイベントの反映
 
