@@ -51,9 +51,9 @@ nova-compute における VM 作成処理は、従来以下の順番で行われ
 
 * `2802-2996;nova.virt.driver.ComputeDriver.emit_event`
 
-現在の Libvirt ドライバは、作成された VM の起動状態を監視する専用のスレッドがあります。
+現在の Libvirt ドライバは、Libvirt 上の VM の状態を監視する専用スレッドを nova-compute 起動直後に生成します。
 
-Nova をはじめとする OpenStack は基本的に Eventlet のグリーンスレッドを使用していますが、この Libvirt 監視スレッドだけは面白いことに Linux/Glibc のネイティブスレッドを使用しています。グリーンスレッドは(昔懐かしい) non-preemptive である為、１スレッドが処理を実行している間は他のスレッドの処理が止まり、実行中のスレッドで特定の処理が実行されない限り次のスレッドに処理が移りません。もし Libvirt の監視スレッドがグリーンスレッドだと、他のスレッドの処理中の Libvirt イベントを見逃してしまうか応答が遅くなる為、preemptive なネイティブスレッドを使用しています。
+Nova をはじめとする OpenStack は基本的に Eventlet のグリーンスレッドを使用していますが、この Libvirt 監視スレッドは珍しいことに Linux/Glibc のネイティブスレッドを使用しています。グリーンスレッドは(昔懐かしい) non-preemptive scheduling である為、１スレッドが処理を実行している間は他のスレッドの処理が止まり、実行中のスレッドで特定の処理が実行されない限り次のスレッドに処理が移りません。もし Libvirt 監視スレッドがグリーンスレッドだと、他のスレッドの処理中の Libvirt イベントを見逃してしまうか応答が遅くなる為、Libvirt 監視スレッドは preemptive scheduling なネイティブスレッドを使用しています。
 
 ### Nova外部のイベントの反映
 
