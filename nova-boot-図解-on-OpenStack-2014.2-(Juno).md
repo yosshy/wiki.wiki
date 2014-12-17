@@ -5,7 +5,7 @@
 「OpenStack (2枚目) Advent Calendar 2014」の 12/4 分「[[続）モンキー・パ●チ]]」で取ったコールトレースだと見ていて何がなんだか分からないので、シーケンス図にしてみました。
 矢印の上の「番号-番号;コード」の番号は[コールトレース](https://gist.github.com/yosshy/94473483f34dc58c8d35#file-boot-log)の行番号です。
 
-![nova boot シーケンス図](image/boot.png)
+![nova boot シーケンス図](image/boot_flatten.png)
 
 順にいくつかトピックを見て行きましょう。
 
