@@ -57,8 +57,7 @@ Nova をはじめとする OpenStack は基本的に Eventlet のグリーンス
 
 ### Nova外部のイベントの反映
 
-従来、nova-compute は1分ごとに行う定期処理の１つとして、ネットワーク情報の更新を行っていました。この際、nova-compute から Neutron にネットワーク情報の問合せを行い、結果を Nova の DB 内にキャッシュしていました。
-これでは、ポートへのフローティング IP 付与など、Neutron 側で実施された変更が Nova 側の DB に反映されるまで、最大１分かかってしまいます。これを避けるため、Neutron 側での変更を Nova が受け取る為の API が Icehouse で出来ました。
+VM 作成時、VM の 仮想 NIC が繋がるポートが ACTIVE になる前に VM が起動し、ゲスト OS が DHCP リクエストを行うと、IP アドレス等の取得に失敗してしまいます。これを避けるため、Neutron 側での変更を Nova が受け取る為の API が Icehouse で出来ました。
 
 * [Admin event callback API](https://blueprints.launchpad.net/nova/+spec/admin-event-callback-api)
 * `3396-3418;外部イベント反映`
