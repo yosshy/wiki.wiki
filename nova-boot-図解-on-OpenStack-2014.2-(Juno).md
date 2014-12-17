@@ -58,6 +58,7 @@ Nova をはじめとする OpenStack は基本的に Eventlet のグリーンス
 ### Nova外部のイベントの反映
 
 VM 作成時、VM の 仮想 NIC が繋がるポートが ACTIVE になる前に VM が起動し、ゲスト OS が DHCP リクエストを行うと、IP アドレス等の取得に失敗してしまいます。これを避けるため、Neutron 側での変更を Nova が受け取る為の API が Icehouse で出来ました。
+この API は Neutron 側でポートに FloatingIP が付与（又は剥奪）された際の Nova への通知にも使用されます。
 
 * [Admin event callback API](https://blueprints.launchpad.net/nova/+spec/admin-event-callback-api)
 * `3396-3418;外部イベント反映`
