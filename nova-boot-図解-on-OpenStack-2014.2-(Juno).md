@@ -11,7 +11,7 @@
 
 ### nova-api からの呼出先の変更（nova-scheduler→nova-conductor)
 
-従来、VM 作成や VM 移動（マイグレーション）は、ユーザからの REST リクエストを nova-api が受け取った後、nova-api⇒nova-scheduler⇒nova-compute の順番で処理が進んでいました。nova-scheduler が VM 作成先や VM 移動先の nova-compute を選択し、その nova-compute にリクエストを転送していました。これを「nova-scheduler の proxy」と表現する事があります。
+従来、VM 作成や移動先指定のない VM 移動（マイグレーション）は、ユーザからの REST リクエストを nova-api が受け取った後、nova-api⇒nova-scheduler⇒nova-compute の順番で処理が進んでいました。nova-scheduler が VM 作成先や VM 移動先の nova-compute を選択し、その nova-compute にリクエストを転送していました。これを「nova-scheduler の proxy」と表現する事があります。
 
 しかし、VM 作成、VM 移動（ライブ、コールド、エバキュエート）と VM 操作が増えると、それぞれに nova-scheduler にメソッドを用意しなければなりません。一方で、nova-scheduler がやっている事は同じで、単に条件に合う nova-compute を選択しているだけです。このため、nova-scheduler は nova-compute の選択のみ行い、VM 作成・移動処理は内部的に nova-conductor が受け持つ事になりました。
 
