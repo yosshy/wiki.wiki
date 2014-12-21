@@ -14,7 +14,7 @@
 
 私は 1995 年に初めて PC-AT 互換機に「UNIXUSER」の付録 CD-ROM で Slackware Linux をインストールして以来の GNU/Linux ユーザです。長年 Linux 等の OSS コミュニティを見てきましたが、時々 GNU/Linux 対 FreeBSD、Red Hat 対 Debian といった比較について周囲と議論する機会がありました。
 
-同様に OpenStack も Eucalyptus、CloudStack といった他のクラウド OS と時々比較されます。Eucalyptus は大学プロジェクトから誕生したクラウド OS で、黎明期の OSS の IaaS 基盤で大きな支持を集めました。また CloudStack は旧 cloud.com というベンチャー企業の商品であり、当初より完成度の高さには定評がありました。
+同様に OpenStack も Eucalyptus、CloudStack といった他のクラウド OS と時々比較されます。Eucalyptus は大学プロジェクトから誕生したクラウド OS で、黎明期の OSS の IaaS 基盤で大きな支持を集めました。また CloudStack は元々、旧 cloud.com というベンチャー企業の商品であり、当初より完成度の高さには定評がありました。
 
 優れたライバル達がいる中で、GNU/Linux や OpenStack が成功した要因は何だったのでしょうか？
 諸説あるかとは思いますが、私は以下の４点が主な理由と考えています。
