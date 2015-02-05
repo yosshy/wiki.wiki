@@ -21,8 +21,8 @@ functions or high SLA for its uniqueness. So, they looks thinking that
 it's not good for uniqueness to provide OpenStack capability as-is and
 to be in a price war.
 
-So, as far as I know, there is a few services providing OpenStack APIs in
-Japan, and it is actually a kind of OpenStack-compatible ones. Because
+So, there is a few services providing OpenStack APIs in Japan as far as
+I know, and it is actually a kind of OpenStack-compatible ones. Because
 it's difficult to provide cloud APIs, but I think they don't
 understand the value of OpenStack APIs; can be used at both public and
 private clouds and may be the de-facto standard of cloud APIs.
