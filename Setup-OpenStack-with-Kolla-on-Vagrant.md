@@ -43,7 +43,7 @@ eth1 が作成されますが、このテンプレートでは適切に設定さ
 また、/etc/hosts を以下のように編集して、ホスト名(ubuntu1)が eth1 のIPアドレスを参照するようにしましょう。
 
     127.0.0.1       localhost
-    192.168.33.11   ubuntu1
+    192.168.33.10   ubuntu1
 
 さて、Ubuntu 15.04 のパッケージ情報とパッケージを更新しましょう。
 
@@ -154,7 +154,7 @@ gnocchi 関連コンテナ３つのビルドは失敗しますが無視します
     export OS_PROJECT_NAME=admin
     export OS_USERNAME=admin
     export OS_PASSWORD=password
-    export OS_AUTH_URL=http://192.168.33.11:35357/v3
+    export OS_AUTH_URL=http://192.168.33.10:35357/v3
 
 openrc の環境変数を読み込みます。
 
