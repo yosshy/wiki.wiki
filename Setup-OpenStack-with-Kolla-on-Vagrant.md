@@ -3,7 +3,7 @@ Vagrant VM は Ubuntu ベース、OpenStack 環境用の Docker コンテナは 
 
 ## VM の準備 (Vagrant)
 
-Docker で aufs を使いたいので、カーネル 3.19 以降を使用する必要があります。よって、Vagrant 上で Ubuntu 15.04 の VM を作る準備をします。
+aufs ベースの Docker コンテナで CentOS を使用する場合、カーネル 3.19 以降を使用する必要があります。よって、Vagrant 上で Ubuntu 15.04 の VM を作る準備をします。
 http://www.vagrantbox.es/ にアクセスすると、Vagrant で利用可能な VM 一覧が表示されます。この中で Ubuntu 15.04 のテンプレートは１つしかありません。
 
     $ vagrant box add ubuntu1504 https://github.com/kraksoft/vagrant-box-ubuntu/releases/download/15.04/ubuntu-15.04-amd64.box
@@ -33,7 +33,7 @@ VM を作りましょう。
 
     $ vagrant ssh ubuntu1
 
-eth1 が作成されますが、このテンプレートでは適切に設定されません。よって設定ファイルを /etc/network/interfaces.d/eth1 を作成します。内容は以下の通り。
+eth1 が作成されますが、このテンプレートでは適切に設定されません。よって設定ファイル /etc/network/interfaces.d/eth1 を作成します。内容は以下の通り。
 
     auto eth1
     iface eth1 inet static
@@ -41,6 +41,7 @@ eth1 が作成されますが、このテンプレートでは適切に設定さ
         netmask 255.255.255.0
 
 また、/etc/hosts を以下のように編集して、ホスト名(ubuntu1)が eth1 のIPアドレスを参照するようにしましょう。
+（これをやらないと RabbitMQ のコンテナで RabbitMQ が起動しません）
 
     127.0.0.1       localhost
     192.168.33.10   ubuntu1
@@ -99,7 +100,7 @@ vagrant ユーザを Docker 用グループに登録します。
 
     $ sudo usermod -aG docker vagrant
 
-一度再起動しておきましょう。
+vagrant アカウントに上記のグループ権限を反映させる事も兼ねて、一度再起動しておきましょう。
 
     $ sudo reboot
 
@@ -108,6 +109,7 @@ vagrant ユーザを Docker 用グループに登録します。
     $ vagrant ssh ubuntu1
 
 Kolla のソースコードを取得し、依存する Python パッケージをインストールします。
+（Kolla のブランチは stable/liberty を使用します）
 
     $ git clone https://git.openstack.org/openstack/kolla
     $ cd kolla
@@ -116,6 +118,7 @@ Kolla のソースコードを取得し、依存する Python パッケージを
     $ sudo cp -a etc/kolla /etc
 
 設定ファイル /etc/kolla/globals.yml を編集します。
+設定ポイントは以下の通り。
 
 - kolla_internal_address: "192.168.33.10"             ← eth1 のIPアドレス
 - docker_pull_policy: "missing"
@@ -124,7 +127,7 @@ Kolla のソースコードを取得し、依存する Python パッケージを
 - enable_haproxy: "no"
 - enable_keepalived: "no"
 
-面白いことに、Kolla で作成された Docker コンテナはネットワークネームスペース (netns) を使用しません。HAProxy のポート番号とバックエンドサービスのポート番号が同じであるため、オールインワン 環境で HAProxy を有効にするとポート番号が被ってバックエンドサービスの起動に失敗します。これを避けるため、`enable_haproxy: "no"` で HAProxy コンテナを作成しないようにします。同様に、オールインワン環境では不要な Keepalived も無効化します。
+HAProxy のポート番号とバックエンドサービスのポート番号が同じであるため、オールインワン 環境で HAProxy を有効にするとポート番号が被ってバックエンドサービスの起動に失敗します。これを避けるため、`enable_haproxy: "no"` で HAProxy コンテナを作成しないようにします。同様に、オールインワン環境では `enable_keepalived: "no"` で不要な Keepalived も無効化します。
 
 次に、Vagrant VM 上で使用できない KVM ではなく QEMU をハイパーバイザとして使うため、/etc/kolla/config/nova/nova-compute.conf に下記の内容を追記します。
 
@@ -133,21 +136,22 @@ Kolla のソースコードを取得し、依存する Python パッケージを
 
 ## Docker コンテナの作成
 
-では、コンテナ群をビルドしましょう。
+コンテナ群をビルドしましょう。
 
     $ ./tools/build.py
 
-gnocchi 関連コンテナ３つのビルドは失敗しますが無視します。
+かなり時間がかかりますが、必要なコンテナが生成されます。
+CentOS の RPM パッケージには gnocchi 関連のパッケージがないため、gnocchi 関連コンテナ３つのビルドは失敗しますが、今回は使用しないので気にしなくて結構です。
 
 ## OpenStack 環境の構築
 
-では、コンテナで OpenStack 環境を構築しましょう。
+コンテナで OpenStack 環境を構築しましょう。
 
     $ sudo ./tools/kolla-ansible deploy
 
 ## OpenStack 環境構築後の設定
 
-完成したら、openrc を作成します。テンプレートは tools/openrc-example にあります。
+openrc を作成します。テンプレートは tools/openrc-example にありますが、結果的に以下の内容になります。
 
     export OS_PROJECT_DOMAIN_ID=default
     export OS_USER_DOMAIN_ID=default
@@ -164,11 +168,9 @@ openrc の環境変数を読み込みます。
 
     $ ./tools/init-runonce
 
-エラーなく終わったなら、これで OpenStack 環境が完成しました。
-
 ## VM 作成
 
-後は通常どおり VM を作成します。
+通常どおり VM を作成します。
 
     $ nova net-list
     $ nova keypair-add key1 > key1.pem 
