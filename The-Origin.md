@@ -1,0 +1,29 @@
+今年は、国内のイベントで他の方の OpenStack に関する講演を聞く機会が何度かありました。講演内容はともかく、困った事に OpenStack の始まりについて間違った説明をしているものが幾つかありました。そこで、「OpenStack はどうスタートしたのか」について、改めて振り返ってみたいと思います。
+
+## Nova の始まり
+
+NASA は 2008年に IT インフラクラウド「Nebula」の構築をスタートしました[1]。当初、NASA は Nebula に AWS クローンの OSS「Eucalyptus 」を使うつもりでしたが、Eucalyptus が NASA の要求するスケーラビリティを実現できなかった事、Eucalyptus の開発体制がオープンでなかった事から、NASA は Eucalyptus の使用を断念します[2]。そこで、NASA が Python というプログラミング言語で Eucalyptus の代わりとなる IaaS 基盤を独自開発し、「Nova」と命名しました。英語でNova は新星を意味しますので、如何にも NASA らしいネーミングと言えます。
+
+このような生い立ちの Nova は当初、Eucalyptus と同様の Amazon EC2 互換の REST API を持つオールインワンの IaaS 基盤を目指していました。よって、当時 Nova の基本的な操作には Eucalyptus のクライアントツール「euca2ools」を使っていました。ただ、EC2 互換 API では、Nova の機能追加に伴う REST API の拡張を柔軟に行う事が難しかったため、Nova は早い時期に独自の REST API を策定して標準 API としました。
+
+面白い事に、当初 Nova は AWS S3 API を使用するシンプルなオブジェクトストレージを独自実装して使用していました。認証機能も無いストレージソフトウェアですが、今でも nova/cmd/objectstore.py としてひっそりと Nova のソースコードに含まれています。
+
+## Swift の始まり
+
+NASA が Nova を開発していた頃、米国の大手ホスティング企業 Rackspace は自社のクラウドストレージサービス「Cloud Files」の基盤を Python で再実装していました[3]。元の実装についての情報は見当たりませんが、Python で開発された Cloud Files 2.0 は前バージョンより耐障害性やスケーラビリティで勝っていたようです[4]。彼らはこの Python 版 Cloud Files 基盤ソフトウェアに「Swift」と命名しました。英語で「Swift」とは「迅速な」という意味があります。
+
+今でこそ、Swift と同様の OSS は幾つかありますが、Swift 登場当初はまだありませんでした。初のケーラブルな OSS オブジェクトストレージ基盤となった Swift は Nova 以上の人気となり、様々な企業や CloudStack のオブジェクトストレージとして使われる事となりました。
+
+## OpenStack の始まり
+
+NASA の Nova と Rackspace の Swift の出会いは運命的でした。同時期に同じ言語で開発され、スケーラブルなクラウド基盤の実現という目標まで同じでした。NASA と Rackspace は 2010 年 7 月に OSS クラウド基盤開発プロジェクト「OpenStack」設立をアナウンスします。
+
+当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
+再配布ライセンスに商利用しやすい Apache License 2.0 を選んだ事もあり、OpenStack は異例のオープンなクラウド基盤開発プロジェクトとなりました。
+
+後は皆さんの知っている通りです。OpenStack は世界最大の OSS クラウド基盤開発プロジェクトとなり、数十のソフトウェア開発プロジェクトを擁するまでになりました。今年で５歳を迎えた OpenStack ですが、その始まりについて是非覚えておいて頂ければと思います。
+
+1. https://open.nasa.gov/blog/nebula-nasa-and-openstack/
+2. http://www.theregister.co.uk/2010/07/20/why_nasa_is_dropping_eucalyptus_from_its_nebula_cloud/
+3. http://c1776742.cdn.cloudfiles.rackspacecloud.com/downloads/pdfs/CloudFilesSwiftDevelopers.pdf
+4. http://www.cloudscaling.com/blog/cloud-computing/cloud-faqs-openstack-storage-swift-basics-q-a/
