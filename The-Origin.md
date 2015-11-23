@@ -6,7 +6,7 @@ NASA は 2008年に IT インフラクラウド「Nebula」の構築をスター
 
 このような生い立ちの Nova は当初、Eucalyptus と同様の Amazon EC2 互換の REST API を持つオールインワンの IaaS 基盤を目指していました。よって、当時 Nova の基本的な操作には Eucalyptus のクライアントツール「euca2ools」を使っていました。ただ、EC2 互換 API では、Nova の機能追加に伴う REST API の拡張を柔軟に行う事が難しかったため、Nova は早い時期に独自の REST API を策定して標準 API としました。
 
-面白い事に、当初 Nova は AWS S3 API を使用するシンプルなオブジェクトストレージを独自実装して使用していました。認証機能も無いストレージソフトウェアですが、今でも nova/cmd/objectstore.py としてひっそりと Nova のソースコードに含まれています。
+余談ですが、当初 Nova は AWS S3 API を使用するシンプルなオブジェクトストレージを独自実装して使用していました。認証機能も無いストレージソフトウェアですが、今でも nova/cmd/objectstore.py としてひっそりと Nova のソースコードに含まれています。
 
 ## Swift の始まり
 
