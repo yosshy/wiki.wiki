@@ -4,7 +4,7 @@
 
 NASA は 2008年に IT インフラクラウド「Nebula」の構築をスタートしました[1]。当初、NASA は Nebula に AWS クローンの OSS「Eucalyptus 」を使うつもりでしたが、Eucalyptus が NASA の要求するスケーラビリティを実現できなかった事、Eucalyptus の開発体制がオープンでなかった事から、NASA は Eucalyptus の使用を断念します[2]。そこで、NASA が Python というプログラミング言語で Eucalyptus の代わりとなる IaaS 基盤を独自開発し、「Nova」と命名しました。英語でNova は新星を意味しますので、如何にも NASA らしいネーミングと言えます。
 
-このような生い立ちの Nova は当初、Eucalyptus と同様の Amazon EC2 互換の REST API を持つオールインワンの IaaS 基盤を目指していました。よって、当時 Nova の基本的な操作には Eucalyptus のクライアントツール「euca2ools」を使っていました。ただ、EC2 互換 API では、Nova の機能追加に伴う REST API の拡張を柔軟に行う事が難しかったため、Nova は早い時期に独自の REST API を策定して標準 API としました。
+このような生い立ちの Nova は当初、Eucalyptus と同様の Amazon EC2 互換の REST API を持つオールインワンの IaaS 基盤を目指していました。よって、当時 Nova の基本的な操作には Eucalyptus のクライアントツール「euca2ools」を使っていました。ただ、EC2 互換 API では、Nova の機能追加に伴う REST API の拡張を柔軟に行う事が難しかったため、Nova は OpenStack スタート後、少なくとも Bexar リリースの時点で既に独自の REST API を実装し、その後標準 API としていきました。
 
 余談ですが、当初 Nova は AWS S3 API を使用するシンプルなオブジェクトストレージを独自実装して使用していました。認証機能も無いストレージソフトウェアですが、今でも nova/cmd/objectstore.py としてひっそりと Nova のソースコードに含まれています。
 
