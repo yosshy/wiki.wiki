@@ -21,7 +21,7 @@ NASA が Nova を開発していた頃、米国の大手ホスティング企業
 Clark は Rackspace 社内に Nova の事をメールで報告しますが、この時点で彼は NASA との協業が実現するとは思っていませんでした。しかし、当時彼の上司だった Jim Curry は 40年間 NASA で勤務し、スペースシャトルや他の宇宙船にも携わった経歴の持ち主でした。１週間後、Curry の働きかけで、NASA と Rackspace のメンバーはクラウド基盤の共同開発について話し合いを持ちました[5]。
 この結果、NASA と Rackspace は 2010 年 7 月に OSS クラウド基盤開発プロジェクト「OpenStack」設立をアナウンスします。
 
-当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
+当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました[6]。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
 再配布ライセンスに商利用しやすい Apache License 2.0 を選んだ事もあり、OpenStack は異例のオープンなクラウド基盤開発プロジェクトとなりました。
 
 後は皆さんの知っている通りです。OpenStack は世界最大の OSS クラウド基盤開発プロジェクトとなり、数十のソフトウェア開発プロジェクトを擁するまでになりました。今年で５歳を迎えた OpenStack ですが、その始まりについて是非覚えておいて頂ければと思います。
@@ -31,3 +31,4 @@ Clark は Rackspace 社内に Nova の事をメールで報告しますが、こ
 3. http://c1776742.cdn.cloudfiles.rackspacecloud.com/downloads/pdfs/CloudFilesSwiftDevelopers.pdf
 4. http://www.cloudscaling.com/blog/cloud-computing/cloud-faqs-openstack-storage-swift-basics-q-a/
 5. http://www.wired.com/2012/04/openstack-3/
+6. http://www.openstack.org/blog/2010/07/introducing-openstack/
