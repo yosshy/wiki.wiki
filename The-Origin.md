@@ -16,11 +16,10 @@ NASA が Nova を開発していた頃、米国の大手ホスティング企業
 
 ## OpenStack の始まり
 
-2010年5月、当時 NASA で Nebula クラウド基盤を構築していた Joshua McKenty が、「Launched Nova」というタイトルの投稿を Blog に掲載しました。１週間後、この投稿により Nova の存在は Rackspace の Rick Clark の知るところとなりました。Rackspace は当時、Swift を OSS 化するだけでなく、Swift と同様のアプローチで Python 版の IaaS 基盤を独自に開発する予定を持っていましたが、Clark が Nova のソースコードをチェックした結果、Nova をベースにすべきと判断したようです。
+2010年5月、当時 NASA で Nebula クラウド基盤を構築していた Joshua McKenty が、「Launched Nova」というタイトルの投稿を Blog に掲載しました。これにより、ほどなく Nova の存在は Rackspace の Rick Clark の知るところとなりました。Rackspace は当時、Swift を OSS 化するだけでなく、Swift と同様のアプローチで Python 版の IaaS 基盤を独自に開発する予定を持っていましたが、Clark が Nova のソースコードをチェックした結果、NASA が Racksapce より３ヶ月先行しており、こちらをベースにした方が良いとの結論に達しました。
 
-Clark は Rackspace 社内に Nova の事をメールで報告しますが、この時点で彼は NASA との協業は実現するとは思っていませんでした。しかし、このメールは彼の上司の Jim Curry にも届きました。Curry は 40年間 NASA で勤務し、スペースシャトルや他の宇宙船にも携わった経歴の持ち主です。１週間後、Curry の働きかけで、NASA と Rackspace のメンバーは会合を持ち、クラウド基盤の共同開発について話し合いを持ちました。[5]
-
-NASA の Nova と Rackspace の Swift の出会いは運命的でした。同時期に同じ言語で開発され、スケーラブルなクラウド基盤の実現という目標まで同じでした。NASA と Rackspace は 2010 年 7 月に OSS クラウド基盤開発プロジェクト「OpenStack」設立をアナウンスします。
+Clark は Rackspace 社内に Nova の事をメールで報告しますが、この時点で彼は NASA との協業は実現するとは思っていませんでした。しかし、彼の上司の Jim Curry は 40年間 NASA で勤務し、スペースシャトルや他の宇宙船にも携わった経歴の持ち主でした。１週間後、Curry の働きかけで、NASA と Rackspace のメンバーはクラウド基盤の共同開発について話し合いを持ちました。[5]
+この結果、NASA と Rackspace は 2010 年 7 月に OSS クラウド基盤開発プロジェクト「OpenStack」設立をアナウンスします。
 
 当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
 再配布ライセンスに商利用しやすい Apache License 2.0 を選んだ事もあり、OpenStack は異例のオープンなクラウド基盤開発プロジェクトとなりました。
