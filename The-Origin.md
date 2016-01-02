@@ -16,12 +16,12 @@ NASA が Nova を開発していた頃、米国の大手ホスティング企業
 
 ## OpenStack の始まり
 
-2010年5月、当時 NASA で Nebula クラウド基盤を構築していた Joshua McKenty が、「Launched Nova」というタイトルの投稿を Blog に掲載しました。これにより、ほどなく Nova の存在は当時 Rackspace に勤務していた Rick Clark の知るところとなりました。Rackspace は当時、Swift を OSS 化するだけでなく、Swift と同様のアプローチで Python 版の IaaS 基盤を独自に開発する予定を持っていましたが、Clark が Nova のソースコードをチェックした結果、NASA が Racksapce より３ヶ月先行しており、こちらをベースにした方が良いとの結論に達しました。
+2010年5月、当時 NASA で Nebula クラウド基盤を構築していた Joshua McKenty が、「Launched Nova」というタイトルの投稿を Blog に掲載しました[5]。これにより、ほどなく Nova の存在は当時 Rackspace に勤務していた Rick Clark の知るところとなりました[6]。Rackspace は当時、Swift を OSS 化するだけでなく、Swift と同様のアプローチで Python 版の IaaS 基盤を独自に開発する予定を持っていましたが、Clark が Nova のソースコードをチェックした結果、NASA が Racksapce より３ヶ月先行しており、こちらをベースにした方が良いとの結論に達しました。
 
-Clark は Rackspace 社内に Nova の事をメールで報告しますが、この時点で彼は NASA との協業が実現するとは思っていませんでした。しかし、当時彼の上司だった Jim Curry は 40年間 NASA で勤務し、スペースシャトルや他の宇宙船にも携わった経歴の持ち主でした。１週間後、Curry の働きかけで、NASA と Rackspace のメンバーはクラウド基盤の共同開発について話し合いを持ちました[5]。
+Clark は Rackspace 社内に Nova の事をメールで報告しますが、この時点で彼は NASA との協業が実現するとは思っていませんでした。しかし、当時彼の上司だった Jim Curry は 40年間 NASA で勤務し、スペースシャトルや他の宇宙船にも携わった経歴の持ち主でした。１週間後、Curry の働きかけで、NASA と Rackspace のメンバーはクラウド基盤の共同開発について話し合いを持ちました。
 この結果、NASA と Rackspace は 2010 年 7 月に OSS クラウド基盤開発プロジェクト「OpenStack」設立をアナウンスします。
 
-当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました[6]。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
+当時はいわゆるオープンコア戦略の結果として公開された OSS クラウド基盤が多い中、NASA と Rackspace は OpenStack を可能な限りオープンなプロジェクトにしたいと考えていました[7]。このため、プロジェクト管理に Ubuntu の開発サイトである launchpad.net を使用し、そこでソースコードやバグ報告、開発マイルストーンや個々の開発項目等をオープンに管理する事にしました。
 再配布ライセンスに商利用しやすい Apache License 2.0 を選んだ事もあり、OpenStack は当時としては異例のオープンなクラウド基盤開発プロジェクトとなりました。
 
 後は皆さんの知っている通りです。OpenStack は世界最大の OSS クラウド基盤開発プロジェクトとなり、数十のソフトウェア開発プロジェクトを擁するまでになりました。今年で５歳を迎えた OpenStack ですが、その始まりについて是非覚えておいて頂ければと思います。
@@ -30,5 +30,6 @@ Clark は Rackspace 社内に Nova の事をメールで報告しますが、こ
 2. http://www.theregister.co.uk/2010/07/20/why_nasa_is_dropping_eucalyptus_from_its_nebula_cloud/
 3. http://c1776742.cdn.cloudfiles.rackspacecloud.com/downloads/pdfs/CloudFilesSwiftDevelopers.pdf
 4. http://www.cloudscaling.com/blog/cloud-computing/cloud-faqs-openstack-storage-swift-basics-q-a/
-5. http://www.wired.com/2012/04/openstack-3/
-6. http://www.openstack.org/blog/2010/07/introducing-openstack/
+5. http://web.archive.org/web/20120904124727/http://www.cognition.ca/2010/05/launched-nova-apache-licensed-cloud-computing-in-python.html
+6. http://www.wired.com/2012/04/openstack-3/
+7. http://www.openstack.org/blog/2010/07/introducing-openstack/
