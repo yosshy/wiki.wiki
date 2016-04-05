@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:openstacksummitaustin2016
+PRODID:-//yosshy/openstacksummitaustin2016//NONSGML v1.0//EN
 DTSTART:20160424T080000
 SUMMARY:OpenStack Summit Austin 2016
 BEGIN:VEVENT
