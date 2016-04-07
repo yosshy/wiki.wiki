@@ -4685,7 +4685,7 @@ DESCRIPTION:When create a profile with wrong parameters or non-exist image
  is profile. Do we need an API for it? When talking to different service ba
  ckends\, we may need to validate profile/policy schemas against service AP
  I versions. We won't be creating a connection to the service before instan
- tiating a resource. How can we do validation effectively?
+ tiating a resource. How can we do validation effectively?
 LOCATION:Boardroom 403
 END:VEVENT
 BEGIN:VEVENT
@@ -5084,10 +5084,10 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DESCRIPTION:Testing and CI (moderator: gampel)--------------------Testin
- g functional / performance / control path DB and cache consistency \,Mult
- i driver DB CI testing etcd\,redis\,zookepper\, ramcloud Multi driver Pub
- Sub CI test 
+DESCRIPTION:Testing and CI (moderator: gampel)--------------------Testing 
+ functional / performance / control path DB and cache consistency \,Multi d
+ river DB CI testing etcd\,redis\,zookepper\, ramcloud Multi driver PubSub 
+ CI test 
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -5248,14 +5248,14 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DESCRIPTION:Topic: Better DistributionDriver: ElynnDescription: - Use t
- ooz as distributed lock management?   tooz is a DLM tool\, by using it we
-  can easily implement lock between multi engines. but it depends on existi
- ng tools like zookeeper\, redis etc. If we introduce tooz\, we might need 
- to depend on these 3 party tools\, how do we constraint the scope of tooz 
- in senlin engine. Need to consider license issue\, CI issue etc. - Should
-  we bring distributed key-value store as the database backends? - Any oth
- er blocking issues when scaling senlin-engine and senlin-api?
+DESCRIPTION:Topic: Better DistributionDriver: ElynnDescription: - Use tooz
+  as distributed lock management?   tooz is a DLM tool\, by using it we can
+  easily implement lock between multi engines. but it depends on existing t
+ ools like zookeeper\, redis etc. If we introduce tooz\, we might need to d
+ epend on these 3 party tools\, how do we constraint the scope of tooz in s
+ enlin engine. Need to consider license issue\, CI issue etc. - Should we b
+ ring distributed key-value store as the database backends? - Any other blo
+ cking issues when scaling senlin-engine and senlin-api?
 LOCATION:Boardroom 403
 END:VEVENT
 BEGIN:VEVENT
@@ -5278,11 +5278,11 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DESCRIPTION:Trove Newton Design Summit Overview             http://bit.ly
- /trove-newton-design-summitPlanning for Python3 support:            htt
- ps://etherpad.openstack.org/p/trove-newton-summit-python3Deploying multi
- ple datastores with the same manager:            https://etherpad.opensta
- ck.org/p/trove-newton-summit-multiple-datastores
+DESCRIPTION:Trove Newton Design Summit Overview             http://bit.ly/
+ trove-newton-design-summitPlanning for Python3 support:            https:/
+ /etherpad.openstack.org/p/trove-newton-summit-python3Deploying multiple da
+ tastores with the same manager:            https://etherpad.openstack.org/
+ p/trove-newton-summit-multiple-datastores
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -5591,9 +5591,9 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DESCRIPTION:DB Consistency next phase (moderator: nick-ma)---------------
- ------------------------- DB consistency next phase using CAS - db-sync 
- mechanism- replace the SQL DB all toghter  
+DESCRIPTION:DB Consistency next phase (moderator: nick-ma)----------------
+ ------------------------ DB consistency next phase using CAS - db-sync mec
+ hanism- replace the SQL DB all toghter  
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -5602,8 +5602,8 @@ DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
 DESCRIPTION:Work sessions are for EC2API contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
- work group environment.Please add your ideas and suggestions to the foll
- owing etherpad:https://etherpad.openstack.org/p/ec2api-N-worksessions
+ work group environment.Please add your ideas and suggestions to the follow
+ ing etherpad:https://etherpad.openstack.org/p/ec2api-N-worksessions
 LOCATION:MR 415A
 END:VEVENT
 BEGIN:VEVENT
@@ -5669,10 +5669,10 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DESCRIPTION:Packaging / Dependency handling- How to better handle XStati
- c updates - How plugins should consume Horizon (separate Horizon lib for 
- example)- Look into NPM issues and how that situation can be improved.h
- ttps://etherpad.openstack.org/p/horizon-newton-packaging
+DESCRIPTION:Packaging / Dependency handling- How to better handle XStatic 
+ updates - How plugins should consume Horizon (separate Horizon lib for exa
+ mple)- Look into NPM issues and how that situation can be improved.https:/
+ /etherpad.openstack.org/p/horizon-newton-packaging
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -6036,9 +6036,9 @@ DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
- l work group environment.We look at the state the new distributed archit
- ecture and what remains to be implemented before making all of the distrib
- uted architecture tests gating.
+ l work group environment.We look at the state the new distributed architec
+ ture and what remains to be implemented before making all of the distribut
+ ed architecture tests gating.
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -6065,8 +6065,8 @@ DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
 DESCRIPTION:Work sessions are for EC2API contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
- work group environment.Please add your ideas and suggestions to the foll
- owing etherpad:https://etherpad.openstack.org/p/ec2api-N-worksessions
+ work group environment.Please add your ideas and suggestions to the follow
+ ing etherpad:https://etherpad.openstack.org/p/ec2api-N-worksessions
 LOCATION:MR 415A
 END:VEVENT
 BEGIN:VEVENT
@@ -6121,8 +6121,8 @@ SUMMARY:Horizon: Operator / Plugin Feedback
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
 DESCRIPTION:An opportunity for operators\, users and plugin developers to 
- provide feedback to the Horizon team about priorities and requirements.h
- ttps://etherpad.openstack.org/p/horizon-newton-feedback
+ provide feedback to the Horizon team about priorities and requirements.htt
+ ps://etherpad.openstack.org/p/horizon-newton-feedback
 LOCATION:Salon D
 END:VEVENT
 BEGIN:VEVENT
@@ -6579,8 +6579,8 @@ DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
- l work group environment.This session is dedicated to making progress on
-  the distributed architecture.  
+ l work group environment.This session is dedicated to making progress on t
+ he distributed architecture.  
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -6689,10 +6689,10 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DESCRIPTION:Kubernetes Integration (moderator: apuimedo)- Raven design (
- API Watcher and CNI Plugin)- libnetwork translation design- Modeling and
-  policy- Security concerns- kube-proxy and internal services implementat
- ion- bare metal / nested - Magnum integration part 
+DESCRIPTION:Kubernetes Integration (moderator: apuimedo)- Raven design (AP
+ I Watcher and CNI Plugin)- libnetwork translation design- Modeling and pol
+ icy- Security concerns- kube-proxy and internal services implementation- b
+ are metal / nested - Magnum integration part 
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -6735,7 +6735,7 @@ DTEND:20160427T193000Z
 DESCRIPTION:This session will cover all the specs which slipped Mitaka\, a
  nd we'll quickly walk through the ones which need priority for Newton. We'
  ll also try to evaluate if some of these need to be moved out of Newton du
- e to no longer being in scope.Session chair: armaxEtherpad
+ e to no longer being in scope.Session chair: armaxEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -6785,24 +6785,24 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Container Clustering
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DESCRIPTION:- How to provide a generic container service for an openstack
-  cloud.- Is it possible to create a auto-scalable\, HA container cluster 
- by triggering docker API directly without using other engines(k8s\, docker
-  swarm\, etc).- What are the problems to resolve?   1) abstraction\; 2) 
- workflow\; 3) monitoring\; 4) scaling\; 5) networking and load-balancing\;
-  6) storage provisioning\;- Use cases:  1) Using senlin to manage kolla 
- containers\; 2) end-user to deploy big data workloads\; 3) operators to up
- grade container images
+DESCRIPTION:- How to provide a generic container service for an openstack 
+ cloud.- Is it possible to create a auto-scalable\, HA container cluster by
+  triggering docker API directly without using other engines(k8s\, docker s
+ warm\, etc).- What are the problems to resolve?   1) abstraction\; 2) work
+ flow\; 3) monitoring\; 4) scaling\; 5) networking and load-balancing\; 6) 
+ storage provisioning\;- Use cases:  1) Using senlin to manage kolla contai
+ ners\; 2) end-user to deploy big data workloads\; 3) operators to upgrade 
+ container images
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DESCRIPTION:        Management Client for Trove:            https://ether
- pad.openstack.org/p/trove-newton-summit-management-client        Migrati
- ng to the OpenStack Client:            https://etherpad.openstack.org/p/t
- rove-newton-summit-openstack-client
+DESCRIPTION:        Management Client for Trove:            https://etherp
+ ad.openstack.org/p/trove-newton-summit-management-client        Migrating 
+ to the OpenStack Client:            https://etherpad.openstack.org/p/trove
+ -newton-summit-openstack-client
 LOCATION:MR 417A
 END:VEVENT
 BEGIN:VEVENT
@@ -7120,9 +7120,9 @@ DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
- l work group environment.Either this session will be dedicated to the di
- stributed architecture\, or we will begin laying out ideas for deploying C
- ongress to meet high-availability and high query throughput demands.
+ l work group environment.Either this session will be dedicated to the dist
+ ributed architecture\, or we will begin laying out ideas for deploying Con
+ gress to meet high-availability and high query throughput demands.
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -7181,11 +7181,11 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DESCRIPTION:Scale 1Discuss / plan improvements to scale:- Reduce/ bette
- r manage API calls- Filter first vs data preload in Admin- Pagination/ f
- iltering\, where is it needed\, what can be added- Improve caching- Page
-  loading in Django based views- Async data callshttps://etherpad.openst
- ack.org/p/horizon-newton-scale
+DESCRIPTION:Scale 1Discuss / plan improvements to scale:- Reduce/ better m
+ anage API calls- Filter first vs data preload in Admin- Pagination/ filter
+ ing\, where is it needed\, what can be added- Improve caching- Page loadin
+ g in Django based views- Async data callshttps://etherpad.openstack.org/p/
+ horizon-newton-scale
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -7216,15 +7216,15 @@ SUMMARY:Kuryr: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
 DESCRIPTION:Magnum Integration and Nested Containers (moderator: fawadkhal
- iq)- Magnum action items- Integration for Docker/Kubernetes/Mesos- Add
- itional policy
+ iq)- Magnum action items- Integration for Docker/Kubernetes/Mesos- Additio
+ nal policy
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neutron: Development track: neutron-lib next steps
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DESCRIPTION:TBDSession chair: henryg/dougwigEtherpad
+DESCRIPTION:TBDSession chair: henryg/dougwigEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -7686,11 +7686,11 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DESCRIPTION:Scale 2Discuss / plan improvements to scale:- Reduce/ bette
- r manage API calls- Filter first vs data preload in Admin- Pagination/ f
- iltering\, where is it needed\, what can be added- Improve caching- Page
-  loading in Django based views- Async data callshttps://etherpad.openst
- ack.org/p/horizon-newton-scale
+DESCRIPTION:Scale 2Discuss / plan improvements to scale:- Reduce/ better m
+ anage API calls- Filter first vs data preload in Admin- Pagination/ filter
+ ing\, where is it needed\, what can be added- Improve caching- Page loadin
+ g in Django based views- Async data callshttps://etherpad.openstack.org/p/
+ horizon-newton-scale
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -7740,18 +7740,18 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DESCRIPTION:Generic Architecture of Kuryr (moderator:  salv-orlando) Arc
- hitecture for allowing integration with multiple container orchestrators a
- nd/or managersAllowing integration with multiple containers (docker\, rkt
- \, etc..)Reusing the same implementations for various use cases or creat
- ing sub-projectsper COE/container
+DESCRIPTION:Generic Architecture of Kuryr (moderator:  salv-orlando) Archi
+ tecture for allowing integration with multiple container orchestrators and
+ /or managersAllowing integration with multiple containers (docker\, rkt\, 
+ etc..)Reusing the same implementations for various use cases or creating s
+ ub-projectsper COE/container
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of *-aas projects
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DESCRIPTION:TBDSession chair: dougwig/?Etherpad
+DESCRIPTION:TBDSession chair: dougwig/?Etherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -7827,21 +7827,21 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DESCRIPTION:Topic: Advanced ScalingDriver: HaiweiDescription:1) scaling
-  to existing node    For some existing cloud which is not created/managed
-  by Senlin\, if cloud operator wants  to add auto-scaling function or some
- thing can easily done by Senlin\,Should Senlin support a way to make thos
- e nova servers under control of Senlin? This can be done by 'senlin node-
- create-exist --exist-node xxx node_name' by adding an option '--exist-node
- '.  The new node can be added to a cluster and controlled by the policies 
- attached to the cluster. This function may be needed when deploying contai
- ner cluster in a cloud.    use case: user may want to use Senlin to start
-  containers in the vms which are created by Magnum( using auto-scaling fun
- ction)2) semi-autoscalingComplex solutions may require outside intervent
- ion/support for making scaling decisions.  For example management approval
-  before scaling beyond certain limits.The proposal here is to support not
- ifications of scaling events and allow\, properly authenticated\, external
-  services to trigger scaling actions.
+DESCRIPTION:Topic: Advanced ScalingDriver: HaiweiDescription:1) scaling to
+  existing node    For some existing cloud which is not created/managed by 
+ Senlin\, if cloud operator wants  to add auto-scaling function or somethin
+ g can easily done by Senlin\,Should Senlin support a way to make those nov
+ a servers under control of Senlin? This can be done by 'senlin node-create
+ -exist --exist-node xxx node_name' by adding an option '--exist-node'.  Th
+ e new node can be added to a cluster and controlled by the policies attach
+ ed to the cluster. This function may be needed when deploying container cl
+ uster in a cloud.    use case: user may want to use Senlin to start contai
+ ners in the vms which are created by Magnum( using auto-scaling function)2
+ ) semi-autoscalingComplex solutions may require outside intervention/suppo
+ rt for making scaling decisions.  For example management approval before s
+ caling beyond certain limits.The proposal here is to support notifications
+  of scaling events and allow\, properly authenticated\, external services 
+ to trigger scaling actions.
 LOCATION:Boardroom 401
 END:VEVENT
 BEGIN:VEVENT
@@ -7857,8 +7857,8 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DESCRIPTION:        Trove Upgrades:            https://etherpad.openstack
- .org/p/trove-newton-summit-trove-upgrades
+DESCRIPTION:        Trove Upgrades:            https://etherpad.openstack.
+ org/p/trove-newton-summit-trove-upgrades
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -8119,16 +8119,16 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DESCRIPTION:Misc. (moderator: gsagie\, apuimedo)- Packaging - Testing (
- Rally/Fullstack)- Documentation- Deployment- Release dates- Needed fea
- tures from Neutron - port forwarding
+DESCRIPTION:Misc. (moderator: gsagie\, apuimedo)- Packaging - Testing (Ral
+ ly/Fullstack)- Documentation- Deployment- Release dates- Needed features f
+ rom Neutron - port forwarding
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron API
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DESCRIPTION:TBDSession chair: amotoki/?Etherpad
+DESCRIPTION:TBDSession chair: amotoki/?Etherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -8190,13 +8190,13 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DESCRIPTION:Topic: High-level abstractions and Their SchedulingDriver: Ya
- nyaDescription:  - Senlin scheduler is not a REAL scheduler now\, do we 
- need to enhance it to make it work as a real one?  - Internal scheduling 
- of actions. Scheduling nodes across places (hosts/vms/zones/...)  - High-
- level abstractions could be a job\, a workload\, a micro-service\, a task\
- , etc. We should support things that are deployable onto a cluster and thu
- s making the cluster really useful to users.
+DESCRIPTION:Topic: High-level abstractions and Their SchedulingDriver: Yan
+ yaDescription:  - Senlin scheduler is not a REAL scheduler now\, do we nee
+ d to enhance it to make it work as a real one?  - Internal scheduling of a
+ ctions. Scheduling nodes across places (hosts/vms/zones/...)  - High-level
+  abstractions could be a job\, a workload\, a micro-service\, a task\, etc
+ . We should support things that are deployable onto a cluster and thus mak
+ ing the cluster really useful to users.
 LOCATION:Boardroom 401
 END:VEVENT
 BEGIN:VEVENT
@@ -8212,10 +8212,10 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Enhancing Ceilometer polling
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DESCRIPTION:Let's discuss Ceilometer polling and how we can improve it.-
-  Support multiple definitions files- Global cache between pollsters- New
-  polling definition file https://etherpad.openstack.org/p/mitaka-telemetry
- -polling- Resource metadata caching
+DESCRIPTION:Let's discuss Ceilometer polling and how we can improve it.- S
+ upport multiple definitions files- Global cache between pollsters- New pol
+ ling definition file https://etherpad.openstack.org/p/mitaka-telemetry-pol
+ ling- Resource metadata caching
 LOCATION:Salon E
 END:VEVENT
 BEGIN:VEVENT
@@ -8569,7 +8569,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron client
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DESCRIPTION:TBDSession chair: amotokiEtherpad
+DESCRIPTION:TBDSession chair: amotokiEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -8626,12 +8626,12 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DESCRIPTION:Topic: Dealing with desired_capacity/HealthDriver: QimingDes
- cription:When creating a cluster we assign a 'desired_capacity' to it. Du
- ring its lifecycle\, the cluster's actual capacity will change to differen
- t values. Some times those values match 'desired_capacity'\, sometimes\, t
- hey don't. We need a rule to guide the changes to desired_capacity. This i
- s also related to the cluster_recover operation.
+DESCRIPTION:Topic: Dealing with desired_capacity/HealthDriver: QimingDescr
+ iption:When creating a cluster we assign a 'desired_capacity' to it. Durin
+ g its lifecycle\, the cluster's actual capacity will change to different v
+ alues. Some times those values match 'desired_capacity'\, sometimes\, they
+  don't. We need a rule to guide the changes to desired_capacity. This is a
+ lso related to the cluster_recover operation.
 LOCATION:Boardroom 401
 END:VEVENT
 BEGIN:VEVENT
@@ -8647,17 +8647,17 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Aodh roadmap & improvements
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DESCRIPTION:Let's discuss Aodh next steps.- Get rid of combination alarm
- s- Aodhclient design- CRUD support in Horizon
+DESCRIPTION:Let's discuss Aodh next steps.- Get rid of combination alarms-
+  Aodhclient design- CRUD support in Horizon
 LOCATION:Salon E
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Trove: Extending back-end (persistent) storage options
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DESCRIPTION:        Extending back-end (persistent) storage options:     
-        https://etherpad.openstack.org/p/trove-newton-summit-extensible-bac
- kend-storage
+DESCRIPTION:        Extending back-end (persistent) storage options:      
+       https://etherpad.openstack.org/p/trove-newton-summit-extensible-back
+ end-storage
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
@@ -8893,12 +8893,12 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DESCRIPTION:UX / UI 1Discuss improvements to the Horizon UX / UI:- Side
-  navigation (yay/nay?)- Remove "Default" theme and make everything bootst
- rap- Inline editing (yay/nay?)- Cross region view- Network Topology upg
- rades- Role of search (plugin/panel/top nav etc.)- More "workflow-based"
-  design ? (Sahara style)- Ongoing theming improvementshttps://etherpad.
- openstack.org/p/horizon-newton-ux
+DESCRIPTION:UX / UI 1Discuss improvements to the Horizon UX / UI:- Side na
+ vigation (yay/nay?)- Remove "Default" theme and make everything bootstrap-
+  Inline editing (yay/nay?)- Cross region view- Network Topology upgrades- 
+ Role of search (plugin/panel/top nav etc.)- More "workflow-based" design ?
+  (Sahara style)- Ongoing theming improvementshttps://etherpad.openstack.or
+ g/p/horizon-newton-ux
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -8932,43 +8932,42 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron architecture
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DESCRIPTION:TBDSession chair: ihrachys/rossella_sEtherpad
+DESCRIPTION:TBDSession chair: ihrachys/rossella_sEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nova: API discoverability and policy
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsC
- hair: Sean Dague (sdague)Spec links: - Embed policy defaults in code -
-  Discoverable policyNotes:    * discuss sdague's proposal on microversi
- on docs    ** (TODO: Link)    * need to agree how to make progress on po
- licy and policy discoverability (maybe submit cross project session?)    
- ** once all extensions are always enabled\, this is more important    ** 
- need API to give small(ish) set of well known allowed capabilities: (creat
- e_server\, delete_server\, etc...) that are static per micro-version    *
- ** separate issue\, but also needed\, is the per server (or per flavor?) c
- apabilities    *** change policy config to directly talk about the above 
- (need to provide some migration tools?)    *** ideally directly map "capa
- bility" to feature classification (to check API coverage for particular te
- chnology combo)        * More default policy "roles"    ** could be use
- d as broad categories for the above policy/capabiltiy discovery    ** mak
- e all operations\, in code\, define which one of these meta-roles applies?
-     ** alaski's spec to embed policy defaults in code: https://review.ope
- nstack.org/#/c/290155/    *** Nova_Project_Admin (list\,create\,delete)\,
-  Nova_Project_Creator (list\, update and create i.e. non-destructive stuff
- )\, Nova_Project_Observer (list any project resources)    *** Nova_Global
- _Admin (delete any server\, anything Nova)\, Nova_Global_Ops (live-migrate
- \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
-     *** Nova_Network_Callback (able to send neutron events for all project
- s)        * Flavor extra specs    ** need volunteer to work versioned o
- bject    ** new API to override image_meta on boot    ** agree generic m
- odel for image_meta relationship    *** image_meta defines what the image
-  requires\, flavor defines what is allowed    *** flavor either:        
- * allow overide of some flavor defaults (including overide os or distro de
- faults)        * allows opt in via image_meta        * override image_me
- ta on boot    ** does this change or feedback to capability discovery at 
- all?Etherpad
+DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsCha
+ ir: Sean Dague (sdague)Spec links: - Embed policy defaults in code - Disco
+ verable policyNotes:    * discuss sdague's proposal on microversion docs  
+   ** (TODO: Link)    * need to agree how to make progress on policy and po
+ licy discoverability (maybe submit cross project session?)    ** once all 
+ extensions are always enabled\, this is more important    ** need API to g
+ ive small(ish) set of well known allowed capabilities: (create_server\, de
+ lete_server\, etc...) that are static per micro-version    *** separate is
+ sue\, but also needed\, is the per server (or per flavor?) capabilities   
+  *** change policy config to directly talk about the above (need to provid
+ e some migration tools?)    *** ideally directly map "capability" to featu
+ re classification (to check API coverage for particular technology combo) 
+        * More default policy "roles"    ** could be used as broad categori
+ es for the above policy/capabiltiy discovery    ** make all operations\, i
+ n code\, define which one of these meta-roles applies?    ** alaski's spec
+  to embed policy defaults in code: https://review.openstack.org/#/c/290155
+ /    *** Nova_Project_Admin (list\,create\,delete)\, Nova_Project_Creator 
+ (list\, update and create i.e. non-destructive stuff)\, Nova_Project_Obser
+ ver (list any project resources)    *** Nova_Global_Admin (delete any serv
+ er\, anything Nova)\, Nova_Global_Ops (live-migrate\, other non-destructiv
+ e stuff)\, Nova_Global_Observer (list all servers)    *** Nova_Network_Cal
+ lback (able to send neutron events for all projects)        * Flavor extra
+  specs    ** need volunteer to work versioned object    ** new API to over
+ ride image_meta on boot    ** agree generic model for image_meta relations
+ hip    *** image_meta defines what the image requires\, flavor defines wha
+ t is allowed    *** flavor either:        * allow overide of some flavor d
+ efaults (including overide os or distro defaults)        * allows opt in v
+ ia image_meta        * override image_meta on boot    ** does this change 
+ or feedback to capability discovery at all?Etherpad
 LOCATION:Salon A
 END:VEVENT
 BEGIN:VEVENT
@@ -9367,12 +9366,12 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DESCRIPTION:UX / UI 2Discuss improvements to the Horizon UX / UI:- Side
-  navigation (yay/nay?)- Remove "Default" theme and make everything bootst
- rap- Inline editing (yay/nay?)- Cross region view- Network Topology upg
- rades- Role of search (plugin/panel/top nav etc.)- More "workflow-based"
-  design ? (Sahara style)- Ongoing theming improvementshttps://etherpad.
- openstack.org/p/horizon-newton-ux
+DESCRIPTION:UX / UI 2Discuss improvements to the Horizon UX / UI:- Side na
+ vigation (yay/nay?)- Remove "Default" theme and make everything bootstrap-
+  Inline editing (yay/nay?)- Cross region view- Network Topology upgrades- 
+ Role of search (plugin/panel/top nav etc.)- More "workflow-based" design ?
+  (Sahara style)- Ongoing theming improvementshttps://etherpad.openstack.or
+ g/p/horizon-newton-ux
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -9413,43 +9412,42 @@ BEGIN:VEVENT
 SUMMARY:Neutron: User feedback track: health checking and troubleshooting
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DESCRIPTION:TBDSession chair: amullerEtherpad
+DESCRIPTION:TBDSession chair: amullerEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nova: API (continued)
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsC
- hair: Sean Dague (sdague)Spec links: - Embed policy defaults in code -
-  Discoverable policyNotes:    * discuss sdague's proposal on microversi
- on docs    ** (TODO: Link)    * need to agree how to make progress on po
- licy and policy discoverability (maybe submit cross project session?)    
- ** once all extensions are always enabled\, this is more important    ** 
- need API to give small(ish) set of well known allowed capabilities: (creat
- e_server\, delete_server\, etc...) that are static per micro-version    *
- ** separate issue\, but also needed\, is the per server (or per flavor?) c
- apabilities    *** change policy config to directly talk about the above 
- (need to provide some migration tools?)    *** ideally directly map "capa
- bility" to feature classification (to check API coverage for particular te
- chnology combo)        * More default policy "roles"    ** could be use
- d as broad categories for the above policy/capabiltiy discovery    ** mak
- e all operations\, in code\, define which one of these meta-roles applies?
-     ** alaski's spec to embed policy defaults in code: https://review.ope
- nstack.org/#/c/290155/    *** Nova_Project_Admin (list\,create\,delete)\,
-  Nova_Project_Creator (list\, update and create i.e. non-destructive stuff
- )\, Nova_Project_Observer (list any project resources)    *** Nova_Global
- _Admin (delete any server\, anything Nova)\, Nova_Global_Ops (live-migrate
- \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
-     *** Nova_Network_Callback (able to send neutron events for all project
- s)        * Flavor extra specs    ** need volunteer to work versioned o
- bject    ** new API to override image_meta on boot    ** agree generic m
- odel for image_meta relationship    *** image_meta defines what the image
-  requires\, flavor defines what is allowed    *** flavor either:        
- * allow overide of some flavor defaults (including overide os or distro de
- faults)        * allows opt in via image_meta        * override image_me
- ta on boot    ** does this change or feedback to capability discovery at 
- all?Etherpad
+DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsCha
+ ir: Sean Dague (sdague)Spec links: - Embed policy defaults in code - Disco
+ verable policyNotes:    * discuss sdague's proposal on microversion docs  
+   ** (TODO: Link)    * need to agree how to make progress on policy and po
+ licy discoverability (maybe submit cross project session?)    ** once all 
+ extensions are always enabled\, this is more important    ** need API to g
+ ive small(ish) set of well known allowed capabilities: (create_server\, de
+ lete_server\, etc...) that are static per micro-version    *** separate is
+ sue\, but also needed\, is the per server (or per flavor?) capabilities   
+  *** change policy config to directly talk about the above (need to provid
+ e some migration tools?)    *** ideally directly map "capability" to featu
+ re classification (to check API coverage for particular technology combo) 
+        * More default policy "roles"    ** could be used as broad categori
+ es for the above policy/capabiltiy discovery    ** make all operations\, i
+ n code\, define which one of these meta-roles applies?    ** alaski's spec
+  to embed policy defaults in code: https://review.openstack.org/#/c/290155
+ /    *** Nova_Project_Admin (list\,create\,delete)\, Nova_Project_Creator 
+ (list\, update and create i.e. non-destructive stuff)\, Nova_Project_Obser
+ ver (list any project resources)    *** Nova_Global_Admin (delete any serv
+ er\, anything Nova)\, Nova_Global_Ops (live-migrate\, other non-destructiv
+ e stuff)\, Nova_Global_Observer (list all servers)    *** Nova_Network_Cal
+ lback (able to send neutron events for all projects)        * Flavor extra
+  specs    ** need volunteer to work versioned object    ** new API to over
+ ride image_meta on boot    ** agree generic model for image_meta relations
+ hip    *** image_meta defines what the image requires\, flavor defines wha
+ t is allowed    *** flavor either:        * allow overide of some flavor d
+ efaults (including overide os or distro defaults)        * allows opt in v
+ ia image_meta        * override image_meta on boot    ** does this change 
+ or feedback to capability discovery at all?Etherpad
 LOCATION:Salon A
 END:VEVENT
 BEGIN:VEVENT
@@ -9483,10 +9481,10 @@ BEGIN:VEVENT
 SUMMARY:Trove: Trove Container Support\, and using CEPH for backups
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DESCRIPTION:        Trove Container Support:            https://etherpad.
- openstack.org/p/trove-newton-summit-container        Implementing CEPH f
- or backups:            https://etherpad.openstack.org/p/trove-newton-summ
- it-ceph-for-backups
+DESCRIPTION:        Trove Container Support:            https://etherpad.o
+ penstack.org/p/trove-newton-summit-container        Implementing CEPH for 
+ backups:            https://etherpad.openstack.org/p/trove-newton-summit-c
+ eph-for-backups
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
@@ -9895,10 +9893,10 @@ BEGIN:VEVENT
 SUMMARY:Nova: Cross-project with Cinder
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DESCRIPTION:Discuss cross-project issues between Nova and Cinder.This wi
- ll primarily focus on:* volume multi-attach* updating volume attachment
-  connector information (for live migrate\, evacuate\, shelve offload)Eth
- erpad with details and notes
+DESCRIPTION:Discuss cross-project issues between Nova and Cinder.This will
+  primarily focus on:* volume multi-attach* updating volume attachment conn
+ ector information (for live migrate\, evacuate\, shelve offload)Etherpad w
+ ith details and notes
 LOCATION:Salon A
 END:VEVENT
 BEGIN:VEVENT
@@ -9953,8 +9951,8 @@ BEGIN:VEVENT
 SUMMARY:Trove: Making it easier to build Trove guest images
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DESCRIPTION:       Making it easier to build guest images:            htt
- ps://etherpad.openstack.org/p/trove-newton-summit-easier-to-build-images
+DESCRIPTION:       Making it easier to build guest images:            http
+ s://etherpad.openstack.org/p/trove-newton-summit-easier-to-build-images
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
@@ -10248,9 +10246,9 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DESCRIPTION:Dragonflow Roadmap (moderator: gampel)-----------------------
- -------------------------------------       - Roadmap and prioritiez    
-    - Deployment and Packaging       - Community efforts
+DESCRIPTION:Dragonflow Roadmap (moderator: gampel)------------------------
+ ------------------------------------       - Roadmap and prioritiez       
+ - Deployment and Packaging       - Community efforts
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
@@ -10392,9 +10390,9 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DESCRIPTION:        Trove Capabilities API:            https://etherpad.o
- penstack.org/p/trove-newton-summit-capabilities-api        Trove API v2:
-             https://etherpad.openstack.org/p/trove-newton-summit-v2-api
+DESCRIPTION:        Trove Capabilities API:            https://etherpad.op
+ enstack.org/p/trove-newton-summit-capabilities-api        Trove API v2:   
+          https://etherpad.openstack.org/p/trove-newton-summit-v2-api
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -10635,9 +10633,9 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DESCRIPTION:Pub-Sub (moderator: gampel)-------------      Pub Sub event 
- reliability      Pub Sub Controller to Controller use cases requirements 
-       Port status       Multicast application and more 
+DESCRIPTION:Pub-Sub (moderator: gampel)-------------      Pub Sub event re
+ liability      Pub Sub Controller to Controller use cases requirements    
+    Port status       Multicast application and more 
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -10780,9 +10778,9 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DESCRIPTION:Ceilometer splitting\, the next steps.Discussion about what 
- is going to be split next in Ceilometer\, like we did with alarming and Ao
- dh.
+DESCRIPTION:Ceilometer splitting\, the next steps.Discussion about what is
+  going to be split next in Ceilometer\, like we did with alarming and Aodh
+ .
 LOCATION:MR 410
 END:VEVENT
 BEGIN:VEVENT
@@ -10796,9 +10794,9 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DESCRIPTION:        Improving code modularity betweek guests and images: 
-            https://etherpad.openstack.org/p/trove-newton-summit-modularity
- -guest-image
+DESCRIPTION:        Improving code modularity betweek guests and images:  
+           https://etherpad.openstack.org/p/trove-newton-summit-modularity-
+ guest-image
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -11017,9 +11015,9 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DESCRIPTION:ML2 and Service topology injection (moderator: gsagie)-------
- ------------------------------------------  - ML2 support  - Service cha
- ining and topology injection
+DESCRIPTION:ML2 and Service topology injection (moderator: gsagie)--------
+ -----------------------------------------  - ML2 support  - Service chaini
+ ng and topology injection
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -11133,9 +11131,9 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DESCRIPTION:Let's talk about documentation.Currently\, the doc is split 
- and managed differently in all telemetry projects. Let's try to bring all 
- of that to a better state and unify a bit our policy.
+DESCRIPTION:Let's talk about documentation.Currently\, the doc is split an
+ d managed differently in all telemetry projects. Let's try to bring all of
+  that to a better state and unify a bit our policy.
 LOCATION:MR 410
 END:VEVENT
 BEGIN:VEVENT
@@ -11149,8 +11147,8 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DESCRIPTION:        Trove Superconductor:            https://etherpad.ope
- nstack.org/p/trove-newton-summit-superconductor
+DESCRIPTION:        Trove Superconductor:            https://etherpad.open
+ stack.org/p/trove-newton-summit-superconductor
 LOCATION:MR 415A
 END:VEVENT
 BEGIN:VEVENT
@@ -11513,7 +11511,7 @@ SUMMARY:Telemetry: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
 DESCRIPTION:Let's tackle some of the items for Ceilometer/Aodh events mana
- gement.- Event alarm RBAC- Multiple worker event evaluation
+ gement.- Event alarm RBAC- Multiple worker event evaluation
 LOCATION:MR 410
 END:VEVENT
 BEGIN:VEVENT
@@ -11727,14 +11725,13 @@ DTEND:20160428T215000Z
 DESCRIPTION:There are several features that now incorporate encryption. Ke
  y management is crucial to the success of those features. The current solu
  tion for key management is to use asingle key manager for an OpenStack dep
- loyment\, and every project will use the samekey manager.                
-                         This proposal will discuss how to support a key m
- anager on a per project basis. This feature will allow cloud customers to 
- choose amongst several key managers to choosethe one that best fits their 
- needs. This will allow customers with highly sensitive data to choose a ke
- y manager that meets security requirements such as FIPS 140-2 whilecustome
- rs with less senstive data can choose a basic software only implementation
- .
+ loyment\, and every project will use the samekey manager.                 
+                        This proposal will discuss how to support a key man
+ ager on a per project basis. This feature will allow cloud customers to ch
+ oose amongst several key managers to choosethe one that best fits their ne
+ eds. This will allow customers with highly sensitive data to choose a key 
+ manager that meets security requirements such as FIPS 140-2 whilecustomers
+  with less senstive data can choose a basic software only implementation.
 LOCATION:MR 406
 END:VEVENT
 BEGIN:VEVENT
@@ -11769,18 +11766,18 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DESCRIPTION:AngularJS in NewtonDiscuss current status of Angular in Hori
- zon:- Documentation- Integration tests- Registry next steps- Customisa
- tion- Inevitable Searchlight demohttps://etherpad.openstack.org/p/horiz
- on-newton-angular
+DESCRIPTION:AngularJS in NewtonDiscuss current status of Angular in Horizo
+ n:- Documentation- Integration tests- Registry next steps- Customisation- 
+ Inevitable Searchlight demohttps://etherpad.openstack.org/p/horizon-newton
+ -angular
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kuryr: tbd
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DESCRIPTION:Kuryr Road map and Priorities (moderator: apuimedo)Users and
-  Deployment use cases 
+DESCRIPTION:Kuryr Road map and Priorities (moderator: apuimedo)Users and D
+ eployment use cases 
 LOCATION:MR 408
 END:VEVENT
 BEGIN:VEVENT
@@ -11796,7 +11793,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: User feedback track: end user and operator pain points
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DESCRIPTION:TBDSession chair: carl_baldwinEtherpad
+DESCRIPTION:TBDSession chair: carl_baldwinEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -11880,9 +11877,9 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DESCRIPTION:Gnocchi\, the next steps.Let's take some time to discuss whe
- re the project is\, what it's solving currently\, and what it's gonna solv
- e next.Feedback welcome!
+DESCRIPTION:Gnocchi\, the next steps.Let's take some time to discuss where
+  the project is\, what it's solving currently\, and what it's gonna solve 
+ next.Feedback welcome!
 LOCATION:MR 410
 END:VEVENT
 BEGIN:VEVENT
@@ -12041,9 +12038,9 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DESCRIPTION:Newton Priorities SessionDiscuss and order our priorities fo
- r the Newton release cyclehttps://etherpad.openstack.org/p/horizon-newto
- n-priorities
+DESCRIPTION:Newton Priorities SessionDiscuss and order our priorities for 
+ the Newton release cyclehttps://etherpad.openstack.org/p/horizon-newton-pr
+ iorities
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -12065,7 +12062,7 @@ SUMMARY:Kuryr: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
 DESCRIPTION:Kuryr Integration with Mesos and Storage (moderator: fawadkhal
- iq\, gsagie\, apuimedo)
+ iq\, gsagie\, apuimedo)
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -12081,7 +12078,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Community track: stadium evolution
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DESCRIPTION:TBDSession chair: armaxEtherpad
+DESCRIPTION:TBDSession chair: armaxEtherpad
 LOCATION:Salon B
 END:VEVENT
 BEGIN:VEVENT
@@ -12106,8 +12103,8 @@ DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
 DESCRIPTION:We will be reviewing the changes we made during Mitaka and gat
  hering feedback about what went well and what needs more work. Then we wil
- l go over additional changes already planned for Newton.https://etherpad
- .openstack.org/p/newton-relmgt-retrospective-and-planning
+ l go over additional changes already planned for Newton.https://etherpad.o
+ penstack.org/p/newton-relmgt-retrospective-and-planning
 LOCATION:Salon D
 END:VEVENT
 BEGIN:VEVENT
