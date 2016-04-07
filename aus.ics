@@ -2515,7 +2515,7 @@ DESCRIPTION:Supporting OpenStack public and private clouds can be extremel
  itional linux support vs. OpenStack supportWhat are the diffences between
   public cloud and private cloud supportWhy so many escalations? How we im
  prove after things blow upArchitecture\,ow do we provide for customer spe
- cific needs
+ cific needs
 LOCATION:Level 4 - Ballroom D
 END:VEVENT
 BEGIN:VEVENT
@@ -2535,7 +2535,7 @@ DESCRIPTION:Cinder has seen explosive growth offering over 70 backend stor
   existing Cinder environment an introduce a Native Docker Cinder plugin\, 
  and how some folks are already using this great combination today! Not to 
  mention a demo with the potential for spectacular failure that you can twe
- et about and tell all your friends!
+ et about and tell all your friends!
 LOCATION:Level 4 - Ballroom E
 END:VEVENT
 BEGIN:VEVENT
@@ -2571,7 +2571,7 @@ DESCRIPTION:Many of us\, developers/individual contributors\, work for a v
  lopers/individual contributors and managers\, and hopefully inspire employ
  ers to modify their RD processes and create the right KPIs to enable their
   developers/individual contributors to succeed in both OpenStack community
-  and their day job.
+  and their day job.
 LOCATION:Level 4 - MR 15
 END:VEVENT
 BEGIN:VEVENT
@@ -2589,7 +2589,7 @@ DESCRIPTION:Companies new to OpenStack will often go through an initial ti
  ledge managementMonitoring and who gets the alerts\; building the escalat
  ion modelLifecycle management\; reclaiming resources\, maintenances\, upg
  radesCapacity planning and should you overcommit resources?Who are the c
- ustomers and how do they interact with the team?
+ ustomers and how do they interact with the team?
 LOCATION:Level 1 - Ballroom C
 END:VEVENT
 BEGIN:VEVENT
@@ -2803,7 +2803,7 @@ DESCRIPTION:The complex architecture\, design\, and difficulties while tro
  we learned to troubleshoot them\, what the root cause was\, and how we arr
  ived at the right solution. Some of these problems are related with scalin
  g load balancers that sit in front of API services\, scaling rabbitmq mess
- age bus\, scaling connections to MariaDB + Galera\, and many more.
+ age bus\, scaling connections to MariaDB + Galera\, and many more.
 LOCATION:Level 4 - Ballroom D
 END:VEVENT
 BEGIN:VEVENT
@@ -2871,7 +2871,7 @@ DESCRIPTION:Workloads of an enterprise like ATT include traditional IT app
  load needs. Also covered is a review of efficient Network architecture inc
  luding merchant silicon switches\, leaf/spine topology and Clos fabric. Un
  ified network designed to meet demands the data rate and throughput demand
- s of IT application\, Big Data\, and Virtual Network Functions.
+ s of IT application\, Big Data\, and Virtual Network Functions.
 LOCATION:Level 1 - Ballroom B
 END:VEVENT
 BEGIN:VEVENT
@@ -3242,7 +3242,7 @@ DESCRIPTION:Cloud-ready apps (cattle) dont need to be migrated\, say visio
   dives into the when\, which and why of migration on OpenStack\, and cover
  s:Migration basics: what happens during migrationWhen migration is a go
  od idea (and when it's not)How to judge which workloads are good candidat
- es for migration (and which are not)How long it takes to migrate and why
+ es for migration (and which are not)How long it takes to migrate and why
  Attendees will leave more capable of successfully evaluating OpenStack mi
  gration projects and workload migration candidates.
 LOCATION:Level 1 - Ballroom C
@@ -3893,9 +3893,9 @@ DTEND:20160426T212041Z
 DESCRIPTION:Discuss the tuning and hardware optimization that has been suc
  cessful for Comcasts multi-petabyte scale Ceph clusters. Review what works
   and what doesn't in designing for both performance and capacity. Discuss 
- some of the operational issues we have encountered and how to avoid them.
+ some of the operational issues we have encountered and how to avoid them.
  Numa TuningCeph Configuration Tips and TricksRados Gateway Design and O
- ptimizationLessons learnedHow to benchmark
+ ptimizationLessons learnedHow to benchmark
 LOCATION:Level 4 - Ballroom E
 END:VEVENT
 BEGIN:VEVENT
@@ -4329,7 +4329,7 @@ DESCRIPTION:Ceph is a popular storage backend for OpenStack deployments\,
  .In addition\, the direction of future work will be described\, including
   how the driver can be extended to provide an NFS share service based on C
  ephFS\, and how this work would integrate with VSOCK-based hypervisor-medi
- atedfilesystem access.
+ atedfilesystem access.
 LOCATION:Level 4 - MR 12 A/B 
 END:VEVENT
 BEGIN:VEVENT
@@ -4687,7 +4687,7 @@ DESCRIPTION:When create a profile with wrong parameters or non-exist image
  is profile. Do we need an API for it? When talking to different service ba
  ckends\, we may need to validate profile/policy schemas against service AP
  I versions. We won't be creating a connection to the service before instan
- tiating a resource. How can we do validation effectively?
+ tiating a resource. How can we do validation effectively?
 LOCATION:Boardroom 403
 END:VEVENT
 BEGIN:VEVENT
@@ -4901,7 +4901,7 @@ DESCRIPTION:Deploying OpenStack is hard\, deploying OpenStack with the ope
  ng your deployment.How\, and where to make configuration changes.What to
   do when openstack-ansible does not support your customization.Tips and t
  ricks to help you with openstack-ansible.How to build on your openstack-a
- nsible deployment with custom components.Where to go for help.
+ nsible deployment with custom components.Where to go for help.
 LOCATION:Level 1 - Ballroom A
 END:VEVENT
 BEGIN:VEVENT
@@ -5063,7 +5063,7 @@ DESCRIPTION:Enterprises are increasingly adopting cloud to support digital
  tegy\, architecture\, and organizational design. From collective discussio
  n\, we will build roadmap for a public\, private and hybrid cloud journey 
  leveraging best practices\, common techniques\, lessons learned and real-w
- orld examples from OpenStack adoptors.
+ orld examples from OpenStack adoptors.
 LOCATION:Level 6 - Salon G
 END:VEVENT
 BEGIN:VEVENT
@@ -5257,7 +5257,7 @@ DESCRIPTION:Topic: Better DistributionDriver: ElynnDescription: - Use t
  to depend on these 3 party tools\, how do we constraint the scope of tooz 
  in senlin engine. Need to consider license issue\, CI issue etc. - Should
   we bring distributed key-value store as the database backends? - Any oth
- er blocking issues when scaling senlin-engine and senlin-api?
+ er blocking issues when scaling senlin-engine and senlin-api?
 LOCATION:Boardroom 403
 END:VEVENT
 BEGIN:VEVENT
@@ -5895,7 +5895,7 @@ DESCRIPTION:Today OpenStack is able to track the state of hypervisors hard
  ing Ceilometer to collect physical network stats - we will discuss how hea
  lth of physical network can be modeled to provide operational insightNetw
  ork aware Nova Scheduler - a Nova scheduler that considers the network con
- ditions while selecting a hypervisor for the workload.
+ ditions while selecting a hypervisor for the workload.
 LOCATION:Level 1 - Ballroom B
 END:VEVENT
 BEGIN:VEVENT
@@ -6241,7 +6241,7 @@ DESCRIPTION:NFV Orchestration spans lots of components and organizations.
  d AutoScaling)Tricircle (MultiSite OpenStack)OPNFV:Parser Project (Te
  mplate requirements)Service Function ChainingVNF Forwarding GraphMultiS
  iteStandards Organizations:ETSI NFVOASIS TOSCA (Data-Model standards)
- IETF NFVRG
+ IETF NFVRG
 LOCATION:Level 6 - Salon G
 END:VEVENT
 BEGIN:VEVENT
@@ -6583,7 +6583,7 @@ DTEND:20160427T193000Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.This session is dedicated to making progress on
-  the distributed architecture.  
+  the distributed architecture.  
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -6696,7 +6696,7 @@ DTEND:20160427T193000Z
 DESCRIPTION:Kubernetes Integration (moderator: apuimedo)- Raven design (
  API Watcher and CNI Plugin)- libnetwork translation design- Modeling and
   policy- Security concerns- kube-proxy and internal services implementat
- ion- bare metal / nested - Magnum integration part 
+ ion- bare metal / nested - Magnum integration part 
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -6806,7 +6806,7 @@ DTEND:20160427T193000Z
 DESCRIPTION:        Management Client for Trove:            https://ether
  pad.openstack.org/p/trove-newton-summit-management-client        Migrati
  ng to the OpenStack Client:            https://etherpad.openstack.org/p/t
- rove-newton-summit-openstack-client
+ rove-newton-summit-openstack-client
 LOCATION:MR 417A
 END:VEVENT
 BEGIN:VEVENT
@@ -6843,7 +6843,7 @@ DESCRIPTION:OpenStack scales\, right? Just plug it in\, crank it to 11\, a
  ncluding lots of delicious graphs!) and some of our strategies to get to o
  ur desired scale.Spoiler alert\, here's some things we'll discuss:Docke
  r Docker Docker DockerRabbitMQ vs. ZeroMQMySQL/MariaDB and Galera cluste
- ringNova's SchedulerNeutron OVNCI/CDRally
+ ringNova's SchedulerNeutron OVNCI/CDRally
 LOCATION:Level 1 - Ballroom A
 END:VEVENT
 BEGIN:VEVENT
@@ -6916,7 +6916,7 @@ DESCRIPTION:The Open Compute Project (OCP -- opencompute.org) is working t
  s (e.g.\, all DC internal power\, simplified FRU structure) and deployed i
  n production at scale by many companies including Facebook.Bringing Open 
  Compute hardware together with OpenStack software is a natural fit\, formi
- ng a combination that is open from top to bottom.
+ ng a combination that is open from top to bottom.
 LOCATION:Level 4 - MR 16 A/B
 END:VEVENT
 BEGIN:VEVENT
@@ -7127,7 +7127,7 @@ DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.Either this session will be dedicated to the di
  stributed architecture\, or we will begin laying out ideas for deploying C
- ongress to meet high-availability and high query throughput demands.
+ ongress to meet high-availability and high query throughput demands.
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -7222,7 +7222,7 @@ DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
 DESCRIPTION:Magnum Integration and Nested Containers (moderator: fawadkhal
  iq)- Magnum action items- Integration for Docker/Kubernetes/Mesos- Add
- itional policy
+ itional policy
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -7428,14 +7428,14 @@ DESCRIPTION:Leveraging the NeCTAR Research Cloud (a national IaaS for rese
   as a composite instrument - using a digital research fabric to support in
  tegrated data storage\, processing\, analysis and visualisation. The fabri
  c is orchestrated to solve specific problems and driven by researcher-defi
- ned workflows. Researchers move their tools to the data.We will discuss:
+ ned workflows. Researchers move their tools to the data.We will discuss:
  Mechanisms that we employ to engage new (and critically important) commun
  ities\, with a particular focus on the biological and medical sciencesPra
  gmatic approaches to architecting and integrating OpenStack for HPCOur ex
  periences with developing HPC middleware that leverages the advantages off
  ered by using a cloud model\, and allows us to deploy HPC systems within h
  oursDesign approaches and specific tuning to bring a KVM based OpenStack 
- up to scratch for mixed HPC
+ up to scratch for mixed HPC
 LOCATION:Level 4 - MR 15
 END:VEVENT
 BEGIN:VEVENT
@@ -7466,7 +7466,7 @@ DESCRIPTION:Testing in general is a difficult challenge\, but testing Open
  e not just records in a database\; they are virtual resources that a user 
  expects to function. If they don't work as expected\, you'll hear about it
  . To avoid these uncomfortable situations\, we test. OpenStack is rigorous
- ly gated\, but issues can still arise once the code is deployed. But how?
+ ly gated\, but issues can still arise once the code is deployed. But how?
  The challenge is that a test environment can never fully account for the a
  ll the variables that exist in a production environment. Functional test c
  overage targets specific behaviors\, but is not exhaustive in the variatio
@@ -7749,7 +7749,7 @@ DESCRIPTION:Generic Architecture of Kuryr (moderator:  salv-orlando) Arc
  hitecture for allowing integration with multiple container orchestrators a
  nd/or managersAllowing integration with multiple containers (docker\, rkt
  \, etc..)Reusing the same implementations for various use cases or creat
- ing sub-projectsper COE/container
+ ing sub-projectsper COE/container
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -7846,7 +7846,7 @@ DESCRIPTION:Topic: Advanced ScalingDriver: HaiweiDescription:1) scaling
  ion/support for making scaling decisions.  For example management approval
   before scaling beyond certain limits.The proposal here is to support not
  ifications of scaling events and allow\, properly authenticated\, external
-  services to trigger scaling actions.
+  services to trigger scaling actions.
 LOCATION:Boardroom 401
 END:VEVENT
 BEGIN:VEVENT
@@ -7863,7 +7863,7 @@ SUMMARY:Trove: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
 DESCRIPTION:        Trove Upgrades:            https://etherpad.openstack
- .org/p/trove-newton-summit-trove-upgrades
+ .org/p/trove-newton-summit-trove-upgrades
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -7875,7 +7875,7 @@ DESCRIPTION:For clouds running mixed operating system workloads\, sometime
  s the right choice of hypervisor is not to always use KVM\; Learn how to d
  eploy and use OpenStack clouds that make use of multiple hypervisors in a 
  single compute region in a seamless way\, providing the ability to deploy 
- each type of workload on the best hypervisor choice.
+ each type of workload on the best hypervisor choice.
 LOCATION:Level 4 - MR 16 A/B
 END:VEVENT
 BEGIN:VEVENT
@@ -8126,7 +8126,7 @@ DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
 DESCRIPTION:Misc. (moderator: gsagie\, apuimedo)- Packaging - Testing (
  Rally/Fullstack)- Documentation- Deployment- Release dates- Needed fea
- tures from Neutron - port forwarding
+ tures from Neutron - port forwarding
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -8275,8 +8275,8 @@ DESCRIPTION:Using Big Data environments as analytics engines to gain usefu
  ting future releases without re-installing.Attendees will learn:- Hadoop
   configurations to best utilize CPU and I/O resources- Storage Best pract
  ices- New ways to orchestrate a cluster with various Hadoop and Spark wor
- kloads- Published performance benchmark results- LIfe cycle management
- 
+ kloads- Published performance benchmark results- LIfe cycle management
+ 
 LOCATION:Level 4 - Ballroom F
 END:VEVENT
 BEGIN:VEVENT
@@ -8699,7 +8699,7 @@ DESCRIPTION:Horizon is the default WebUI for OpenStack clouds but sometime
   in your organization to build a holistic control plane for your entire IT
   environment!In this talk\, we will discuss/demonstrate how to create an 
  IT infrastructure web portal based on OpenStack APIs and also incorporate 
- capabilities exposed by automation tools such as Chef or ServerSpec.
+ capabilities exposed by automation tools such as Chef or ServerSpec.
 LOCATION:Level 4 - MR 17 A/B
 END:VEVENT
 BEGIN:VEVENT
@@ -8738,11 +8738,11 @@ DESCRIPTION:Dragonflow is an open source distributed control plane impleme
   applications.Dragonflow aims at solving the performance and scale proble
  ms in Neutron leveraging lessons Learned from running OpenStack at scale a
  nd doing it the SDN way.We will cover the following topics:Dragonflow i
- ntroduction and progressPluggable topology and policy distribution model
+ ntroduction and progressPluggable topology and policy distribution model
  Supported distributed networking services (DHCP\, Routing and more)Innova
  tive and interesting solutions for some hot networking topics: Security gr
  oups\, Container networking\, Service chaining  topology injection\, Integ
- ration with smart NICs for h/w offloading
+ ration with smart NICs for h/w offloading
 LOCATION:Level 1 - Ballroom B
 END:VEVENT
 BEGIN:VEVENT
@@ -8904,7 +8904,7 @@ DESCRIPTION:UX / UI 1Discuss improvements to the Horizon UX / UI:- Side
  rap- Inline editing (yay/nay?)- Cross region view- Network Topology upg
  rades- Role of search (plugin/panel/top nav etc.)- More "workflow-based"
   design ? (Sahara style)- Ongoing theming improvementshttps://etherpad.
- openstack.org/p/horizon-newton-ux
+ openstack.org/p/horizon-newton-ux
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -8965,7 +8965,7 @@ DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsC
   Nova_Project_Creator (list\, update and create i.e. non-destructive stuff
  )\, Nova_Project_Observer (list any project resources)    *** Nova_Global
  _Admin (delete any server\, anything Nova)\, Nova_Global_Ops (live-migrate
- \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
+ \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
      *** Nova_Network_Callback (able to send neutron events for all project
  s)        * Flavor extra specs    ** need volunteer to work versioned o
  bject    ** new API to override image_meta on boot    ** agree generic m
@@ -9239,7 +9239,7 @@ DESCRIPTION:The maximum transmission unit (MTU) defines the maximum size o
  f valid and invalid MTU configurations on a physical network.Relate physi
  cal networks to virtual networks.Discuss neutron MTU problems using both 
  the Linux bridge and Open vSwitch agents on physical networks with 1500 an
- d 9000 byte MTUs.Discuss our solution to these problems.
+ d 9000 byte MTUs.Discuss our solution to these problems.
 LOCATION:Level 4 - Ballroom D
 END:VEVENT
 BEGIN:VEVENT
@@ -9446,7 +9446,7 @@ DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsC
   Nova_Project_Creator (list\, update and create i.e. non-destructive stuff
  )\, Nova_Project_Observer (list any project resources)    *** Nova_Global
  _Admin (delete any server\, anything Nova)\, Nova_Global_Ops (live-migrate
- \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
+ \, other non-destructive stuff)\, Nova_Global_Observer (list all servers)
      *** Nova_Network_Callback (able to send neutron events for all project
  s)        * Flavor extra specs    ** need volunteer to work versioned o
  bject    ** new API to override image_meta on boot    ** agree generic m
@@ -9681,7 +9681,7 @@ DESCRIPTION:The technology industry has been abuzz about cloud workload co
  system.This past December\, two new groups were launched with a goal of c
  reating open\, industry standards. The first called the Open Container Ini
  tiative (http://www.opencontainers.org)\, and the second called the Cloud 
- Native Computing Foundation (http://cncf.io)
+ Native Computing Foundation (http://cncf.io)
 LOCATION:Level 1 - Ballroom C
 END:VEVENT
 BEGIN:VEVENT
@@ -10805,7 +10805,7 @@ DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
 DESCRIPTION:        Improving code modularity betweek guests and images: 
             https://etherpad.openstack.org/p/trove-newton-summit-modularity
- -guest-image
+ -guest-image
 LOCATION:MR 415B
 END:VEVENT
 BEGIN:VEVENT
@@ -11157,7 +11157,7 @@ SUMMARY:Trove: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
 DESCRIPTION:        Trove Superconductor:            https://etherpad.ope
- nstack.org/p/trove-newton-summit-superconductor
+ nstack.org/p/trove-newton-summit-superconductor
 LOCATION:MR 415A
 END:VEVENT
 BEGIN:VEVENT
@@ -11302,7 +11302,7 @@ DESCRIPTION:Describe OpenStack Neutron advanced services flavor framework
  he operator controls what exact driver and parameters are used.Load Balan
  cing as a Service (LBaaS) has delivered the first functionality for flavor
  s. This presentation discusses the current features and proposed future st
- eps.
+ eps.
 LOCATION:Level 4 - Ballroom D
 END:VEVENT
 BEGIN:VEVENT
@@ -11779,7 +11779,7 @@ DTEND:20160428T215000Z
 DESCRIPTION:AngularJS in NewtonDiscuss current status of Angular in Hori
  zon:- Documentation- Integration tests- Registry next steps- Customisa
  tion- Inevitable Searchlight demohttps://etherpad.openstack.org/p/horiz
- on-newton-angular
+ on-newton-angular
 LOCATION:MR 412
 END:VEVENT
 BEGIN:VEVENT
@@ -12072,7 +12072,7 @@ SUMMARY:Kuryr: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
 DESCRIPTION:Kuryr Integration with Mesos and Storage (moderator: fawadkhal
- iq\, gsagie\, apuimedo)
+ iq\, gsagie\, apuimedo)
 LOCATION:MR 414
 END:VEVENT
 BEGIN:VEVENT
@@ -12629,3 +12629,4 @@ DESCRIPTION:.
 LOCATION:Lounges
 END:VEVENT
 END:VCALENDAR
+
