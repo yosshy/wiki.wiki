@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T150000Z
 DTEND:20160424T180000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T151500Z
 DTEND:20160424T181500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T153000Z
 DTEND:20160424T183000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T184000Z
 DTEND:20160424T214000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T190000Z
 DTEND:20160424T220000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -106,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160424T192000Z
 DTEND:20160424T222000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -126,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In
 DTSTART:20160424T200000Z
 DTEND:20160425T000000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Attendee check in.
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In & Bag / Coat Check
 DTSTART:20160425T120000Z
 DTEND:20160426T010000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Attendee registration and bag/ coat check.
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
@@ -142,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStack: What's New?
 DTSTART:20160425T140000Z
 DTEND:20160425T142000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please join Jonathan Bryce and featured users for keynotes. Mo
  re details to come.
 LOCATION:Level 1 - Expo Hall 2/3
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Bimodal IT as the Foundation for Digital Business  
 DTSTART:20160425T142000Z
 DTEND:20160425T143500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for more details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -159,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStack + AT Innovation = AT Integrated Cloud
 DTSTART:20160425T143500Z
 DTEND:20160425T145000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:    ATTs network has experienced enormous growth in traffic in
   the last several years and the trend continues unabated. Our software def
  ined network initiative addresses the escalating traffic demands and bring
@@ -177,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Mirantis Sponsor Keynote
 DTSTART:20160425T145000Z
 DTEND:20160425T150000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:How SAP runs IoT on top of OpenStack
 DTSTART:20160425T150000Z
 DTEND:20160425T151000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Superuser Awards
 DTSTART:20160425T151000Z
 DTEND:20160425T152000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -201,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:Red Hat Sponsor Keynote
 DTSTART:20160425T152000Z
 DTEND:20160425T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -209,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Driving the Future with Volkswagen Group
 DTSTART:20160425T153000Z
 DTEND:20160425T154500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -217,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges
 DTSTART:20160425T154500Z
 DTEND:20160425T161500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break
 LOCATION:Lounges
 END:VEVENT
@@ -225,7 +225,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160425T160000Z
 DTEND:20160425T190000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160425T162000Z
 DTEND:20160425T192000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -265,7 +265,7 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 1
 DTSTART:20160425T174500Z
 DTEND:20160425T190000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Enjoy lunch.
 LOCATION:Level 1 - Expo Hall 5
 END:VEVENT
@@ -273,21 +273,21 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 1
 DTSTART:20160425T174500Z
 DTEND:20160425T190040Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 1
 DTSTART:20160425T174519Z
 DTEND:20160425T190059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 4 - Salon C
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160425T192000Z
 DTEND:20160425T222000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -307,7 +307,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160425T194000Z
 DTEND:20160425T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -327,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160425T200000Z
 DTEND:20160425T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -347,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges
 DTSTART:20160425T212000Z
 DTEND:20160425T214000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges
 LOCATION:Lounges
 END:VEVENT
@@ -355,7 +355,7 @@ BEGIN:VEVENT
 SUMMARY:Marketplace Booth Crawl Happy Hour
 DTSTART:20160425T231000Z
 DTEND:20160426T003000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Kick off the opening of the Marketplace expo hall at the Booth
   Crawl HappyHouron Monday with drinks\, appetizers and a chance to win big
  !NEW! Particiapte in the Tech Trivia Booth Crawl game. OpenStack ishosting
@@ -379,7 +379,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStack Operators Party
 DTSTART:20160426T003000Z
 DTEND:20160426T043000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:RSVP Required.Join us for a fun evening with live music\, all-
  you-can drink beers\, and BBQ. Share your deployment stories with other Op
  enStack operators.
@@ -389,14 +389,14 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In & Bag / Coat Check
 DTSTART:20160426T130019Z
 DTEND:20160427T003039Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Not Invented Here: Collaborate or Die in the Billion Device Era
 DTSTART:20160426T140000Z
 DTEND:20160426T141000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please join Mark Collier and featured users for keynote presen
  tations. More to come.
 LOCATION:Level 1 - Expo Hall 2/3
@@ -405,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:Apache Mesos on OpenStack at Time Warner Cable
 DTSTART:20160426T141000Z
 DTEND:20160426T141500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -413,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Running Kubernetes on OpenStack at LivePerson
 DTSTART:20160426T141500Z
 DTEND:20160426T142000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -421,7 +421,7 @@ BEGIN:VEVENT
 SUMMARY:Building a SmartCity with IoT
 DTSTART:20160426T142000Z
 DTEND:20160426T143000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -429,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStack and Kubernetes: Inception
 DTSTART:20160426T143000Z
 DTEND:20160426T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -437,7 +437,7 @@ BEGIN:VEVENT
 SUMMARY:Cisco Sponsor Keynote
 DTSTART:20160426T144000Z
 DTEND:20160426T145000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:    OpenStack and cloud computing continue to grow unabated as
   they move into an ever broader range of use cases across public\, private
  \, and hybrid clouds. Software-defined infrastructure and cloud-delivered 
@@ -454,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Improving UX with OpenStackClient 
 DTSTART:20160426T145000Z
 DTEND:20160426T150000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -462,7 +462,7 @@ BEGIN:VEVENT
 SUMMARY:FutureCity App Hackathon Showcase
 DTSTART:20160426T150000Z
 DTEND:20160426T151000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -471,7 +471,7 @@ SUMMARY:Underhyped but Changing the World: OpenStack for Universities & Re
  search
 DTSTART:20160426T151000Z
 DTEND:20160426T152000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -479,7 +479,7 @@ BEGIN:VEVENT
 SUMMARY:Intel Sponsor Keynote
 DTSTART:20160426T152000Z
 DTEND:20160426T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back here for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -487,7 +487,7 @@ BEGIN:VEVENT
 SUMMARY:What's Driving OpenStack Public Cloud Momentum?
 DTSTART:20160426T153000Z
 DTEND:20160426T153500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Please check back for further details.
 LOCATION:Level 1 - Expo Hall 2/3
 END:VEVENT
@@ -495,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:OVH: Building a Public Cloud that Scales
 DTSTART:20160426T153500Z
 DTEND:20160426T154000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:During the keynote\, OVH will present its high-performance and
   large-scale OpenStack-based cloud that efficiently combines dedicated and
   shared resources. OVHs unique offering allows both cloud newcomers and Op
@@ -506,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160426T154500Z
 DTEND:20160426T161500Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -514,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Marketplace Open to Attendees
 DTSTART:20160426T154500Z
 DTEND:20160426T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Come see the OpenStack Marketplace!
 LOCATION:Level 1 - Marketplace Expo Hall 4
 END:VEVENT
@@ -522,7 +522,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160426T160000Z
 DTEND:20160426T190000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -542,7 +542,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160426T162000Z
 DTEND:20160426T192000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -562,28 +562,28 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 2
 DTSTART:20160426T174519Z
 DTEND:20160426T190059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 2
 DTSTART:20160426T174519Z
 DTEND:20160426T190059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 2
 DTSTART:20160426T174519Z
 DTEND:20160426T190059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 4 - Salon C
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160426T192000Z
 DTEND:20160426T222000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -603,7 +603,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160426T194000Z
 DTEND:20160426T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -623,7 +623,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160426T200000Z
 DTEND:20160426T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -643,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160426T212000Z
 DTEND:20160426T214000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -651,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:StackCity Austin: a Community Festival for Stackers
 DTSTART:20160427T000000Z
 DTEND:20160427T040000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:RSVP RequiredRSVP NOW -https://stackcityaustin.eventbrite.comO
  n Tuesday night\, April 26\, experience the best of what Austin has to off
  er at this Texas-sized community evening event. Stroll afew blocks from th
@@ -677,14 +677,14 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In & Bag / Coat Check
 DTSTART:20160427T133000Z
 DTEND:20160427T233020Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cinder: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -692,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -700,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Documentation contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -710,7 +710,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -720,7 +720,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -728,7 +728,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -736,7 +736,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -744,7 +744,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Magnum contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -754,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:Monasca: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Monasca contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -764,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -772,7 +772,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -782,7 +782,7 @@ BEGIN:VEVENT
 SUMMARY:RefStack: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for RefStack contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -792,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -802,7 +802,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:When create a profile with wrong parameters or non-exist image
   id\, it will still be created. But it will fail to create a node using th
  is profile. Do we need an API for it? When talking to different service ba
@@ -815,7 +815,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: tbd
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -823,7 +823,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Telemetry contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -833,7 +833,7 @@ BEGIN:VEVENT
 SUMMARY:UX: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for UX contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -843,7 +843,7 @@ BEGIN:VEVENT
 SUMMARY:Winstackers: Work session
 DTSTART:20160427T140000Z
 DTEND:20160427T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Winstackers contributors to discuss impl
  ementation details and making quick progress over specific issues\, in a s
  mall work group environment.
@@ -853,7 +853,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T140000Z
 DTEND:20160427T170000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -873,7 +873,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T143000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -893,7 +893,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -901,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Designate contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -911,7 +911,7 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Testing and CI (moderator: gampel)--------------------Testing 
  functional / performance / control path DB and cache consistency \,Multi d
  river DB CI testing etcd\,redis\,zookepper\, ramcloud Multi driver PubSub 
@@ -922,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:Freezer: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -930,7 +930,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -940,7 +940,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -948,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -956,7 +956,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Magnum contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -966,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:Monasca: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Monasca contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -976,7 +976,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -984,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -994,7 +994,7 @@ BEGIN:VEVENT
 SUMMARY:QA: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1002,7 +1002,7 @@ BEGIN:VEVENT
 SUMMARY:RefStack: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for RefStack contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1012,7 +1012,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1022,7 +1022,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Topic: Better DistributionDriver: ElynnDescription: - Use tooz
   as distributed lock management?   tooz is a DLM tool\, by using it we can
   easily implement lock between multi engines. but it depends on existing t
@@ -1037,7 +1037,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: tbd
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1045,7 +1045,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Telemetry contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -1055,7 +1055,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T145000Z
 DTEND:20160427T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Trove Newton Design Summit Overview             http://bit.ly/
  trove-newton-design-summitPlanning for Python3 support:            https:/
  /etherpad.openstack.org/p/trove-newton-summit-python3Deploying multiple da
@@ -1067,7 +1067,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T150000Z
 DTEND:20160427T180000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -1087,7 +1087,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160427T153000Z
 DTEND:20160427T160000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -1095,7 +1095,7 @@ BEGIN:VEVENT
 SUMMARY:Marketplace Open to Attendees
 DTSTART:20160427T153000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Come see the OpenStack Marketplace!
 LOCATION:Level 1 - Marketplace Expo Hall 4
 END:VEVENT
@@ -1103,7 +1103,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -1111,7 +1111,7 @@ BEGIN:VEVENT
 SUMMARY:Congress: Integrations with other OpenStack projects
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:During this session\, we will discuss potential integrations w
  ith other OpenStack projects.  Currently on the schedule are Monasca and N
  ova.
@@ -1121,7 +1121,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Designate contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -1131,7 +1131,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1139,7 +1139,7 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:DB Consistency next phase (moderator: nick-ma)----------------
  ------------------------ DB consistency next phase using CAS - db-sync mec
  hanism- replace the SQL DB all toghter  
@@ -1149,7 +1149,7 @@ BEGIN:VEVENT
 SUMMARY:EC2API: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for EC2API contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.Please add your ideas and suggestions to the follow
@@ -1160,7 +1160,7 @@ BEGIN:VEVENT
 SUMMARY:Freezer: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Freezer contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -1170,7 +1170,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1180,7 +1180,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Glance contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1190,7 +1190,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Packaging / Dependency handling- How to better handle XStatic 
  updates - How plugins should consume Horizon (separate Horizon lib for exa
  mple)- Look into NPM issues and how that situation can be improved.https:/
@@ -1201,7 +1201,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -1209,7 +1209,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1217,7 +1217,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -1225,7 +1225,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Magnum contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1235,7 +1235,7 @@ BEGIN:VEVENT
 SUMMARY:Monasca: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Monasca contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -1245,7 +1245,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -1253,7 +1253,7 @@ BEGIN:VEVENT
 SUMMARY:QA: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for QA contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -1263,7 +1263,7 @@ BEGIN:VEVENT
 SUMMARY:RefStack: Work session
 DTSTART:20160427T160000Z
 DTEND:20160427T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for RefStack contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1273,7 +1273,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -1281,7 +1281,7 @@ BEGIN:VEVENT
 SUMMARY:Congress: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.We look at the state the new distributed architec
@@ -1293,7 +1293,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Designate contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -1303,7 +1303,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Documentation contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -1313,7 +1313,7 @@ BEGIN:VEVENT
 SUMMARY:EC2API: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for EC2API contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.Please add your ideas and suggestions to the follow
@@ -1324,7 +1324,7 @@ BEGIN:VEVENT
 SUMMARY:Freezer: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Freezer contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -1334,7 +1334,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1344,7 +1344,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Glance contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1354,7 +1354,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Operator / Plugin Feedback
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:An opportunity for operators\, users and plugin developers to 
  provide feedback to the Horizon team about priorities and requirements.htt
  ps://etherpad.openstack.org/p/horizon-newton-feedback
@@ -1364,7 +1364,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Infrastructure contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -1374,7 +1374,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Ironic contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1384,7 +1384,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1392,7 +1392,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -1400,7 +1400,7 @@ BEGIN:VEVENT
 SUMMARY:Monasca: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Monasca contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -1410,7 +1410,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -1418,7 +1418,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -1426,7 +1426,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: tbd
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1434,7 +1434,7 @@ BEGIN:VEVENT
 SUMMARY:UX: Work session
 DTSTART:20160427T165000Z
 DTEND:20160427T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for UX contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -1444,28 +1444,28 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 3
 DTSTART:20160427T173019Z
 DTEND:20160427T185059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 3
 DTSTART:20160427T173019Z
 DTEND:20160427T185059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 3
 DTSTART:20160427T173019Z
 DTEND:20160427T185059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 4 - Salon C
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T180000Z
 DTEND:20160427T210000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -1485,7 +1485,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T183000Z
 DTEND:20160427T213000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -1505,7 +1505,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1515,7 +1515,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Cinder contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1525,7 +1525,7 @@ BEGIN:VEVENT
 SUMMARY:Congress: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.This session is dedicated to making progress on t
@@ -1536,7 +1536,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Designate contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -1546,7 +1546,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1556,7 +1556,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Infrastructure contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -1566,7 +1566,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: tbd
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -1574,7 +1574,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1584,7 +1584,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -1594,7 +1594,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Kubernetes Integration (moderator: apuimedo)- Raven design (AP
  I Watcher and CNI Plugin)- libnetwork translation design- Modeling and pol
  icy- Security concerns- kube-proxy and internal services implementation- b
@@ -1605,7 +1605,7 @@ BEGIN:VEVENT
 SUMMARY:Monasca: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Monasca contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -1615,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: completing the Mitaka backlog
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:This session will cover all the specs which slipped Mitaka\, a
  nd we'll quickly walk through the ones which need priority for Newton. We'
  ll also try to evaluate if some of these need to be moved out of Newton du
@@ -1626,7 +1626,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -1634,7 +1634,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: tbd
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1642,7 +1642,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: tbd
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -1650,7 +1650,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: tbd
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1658,7 +1658,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Container Clustering
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:- How to provide a generic container service for an openstack 
  cloud.- Is it possible to create a auto-scalable\, HA container cluster by
   triggering docker API directly without using other engines(k8s\, docker s
@@ -1673,7 +1673,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T185000Z
 DTEND:20160427T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Management Client for Trove:            https://etherp
  ad.openstack.org/p/trove-newton-summit-management-client        Migrating 
  to the OpenStack Client:            https://etherpad.openstack.org/p/trove
@@ -1684,7 +1684,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160427T190000Z
 DTEND:20160427T220000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -1704,7 +1704,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1714,7 +1714,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Cinder contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1724,7 +1724,7 @@ BEGIN:VEVENT
 SUMMARY:Congress: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Congress contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.Either this session will be dedicated to the dist
@@ -1736,7 +1736,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Designate contributors to discuss implem
  entation details and making quick progress over specific issues\, in a sma
  ll work group environment.
@@ -1746,7 +1746,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1756,7 +1756,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -1764,7 +1764,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Scale 1Discuss / plan improvements to scale:- Reduce/ better m
  anage API calls- Filter first vs data preload in Admin- Pagination/ filter
  ing\, where is it needed\, what can be added- Improve caching- Page loadin
@@ -1776,7 +1776,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -1784,7 +1784,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1792,7 +1792,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -1802,7 +1802,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Magnum Integration and Nested Containers (moderator: fawadkhal
  iq)- Magnum action items- Integration for Docker/Kubernetes/Mesos- Additio
  nal policy
@@ -1812,7 +1812,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: neutron-lib next steps
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: henryg/dougwigEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -1820,7 +1820,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -1828,7 +1828,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Oslo contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1838,7 +1838,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -1846,7 +1846,7 @@ BEGIN:VEVENT
 SUMMARY:QA: tbd
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1854,7 +1854,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1864,7 +1864,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160427T194000Z
 DTEND:20160427T202000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -1874,7 +1874,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -1884,7 +1884,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Cinder contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -1894,7 +1894,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: tbd
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -1902,7 +1902,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: tbd
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -1910,7 +1910,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1920,7 +1920,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Scale 2Discuss / plan improvements to scale:- Reduce/ better m
  anage API calls- Filter first vs data preload in Admin- Pagination/ filter
  ing\, where is it needed\, what can be added- Improve caching- Page loadin
@@ -1932,7 +1932,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: tbd
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -1940,7 +1940,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: tbd
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -1948,7 +1948,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -1958,7 +1958,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Generic Architecture of Kuryr (moderator:  salv-orlando) Archi
  tecture for allowing integration with multiple container orchestrators and
  /or managersAllowing integration with multiple containers (docker\, rkt\, 
@@ -1970,7 +1970,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of *-aas projects
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: dougwig/?Etherpad
 LOCATION:Salon B
 END:VEVENT
@@ -1978,7 +1978,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -1986,7 +1986,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Oslo contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -1996,7 +1996,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2006,7 +2006,7 @@ BEGIN:VEVENT
 SUMMARY:Security: Threat Analysis in OpenStack
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -2014,7 +2014,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Topic: Advanced ScalingDriver: HaiweiDescription:1) scaling to
   existing node    For some existing cloud which is not created/managed by 
  Senlin\, if cloud operator wants  to add auto-scaling function or somethin
@@ -2036,7 +2036,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2046,7 +2046,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160427T203000Z
 DTEND:20160427T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Trove Upgrades:            https://etherpad.openstack.
  org/p/trove-newton-summit-trove-upgrades
 LOCATION:MR 415B
@@ -2055,7 +2055,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160427T211000Z
 DTEND:20160427T213000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -2063,7 +2063,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: tbd
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -2071,7 +2071,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: tbd
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -2079,7 +2079,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: tbd
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -2087,7 +2087,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -2097,7 +2097,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Ironic contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2107,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2117,7 +2117,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2127,7 +2127,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Misc. (moderator: gsagie\, apuimedo)- Packaging - Testing (Ral
  ly/Fullstack)- Documentation- Deployment- Release dates- Needed features f
  rom Neutron - port forwarding
@@ -2137,7 +2137,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron API
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: amotoki/?Etherpad
 LOCATION:Salon B
 END:VEVENT
@@ -2145,7 +2145,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -2153,7 +2153,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2163,7 +2163,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Puppet OpenStack contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2173,7 +2173,7 @@ BEGIN:VEVENT
 SUMMARY:QA: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for QA contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -2184,7 +2184,7 @@ SUMMARY:Security: PKI in Refstack (Use cases for PKI\, types of PKI deploy
  ments\, objectives)
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -2192,7 +2192,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Topic: High-level abstractions and Their SchedulingDriver: Yan
  yaDescription:  - Senlin scheduler is not a REAL scheduler now\, do we nee
  d to enhance it to make it work as a real one?  - Internal scheduling of a
@@ -2206,7 +2206,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2216,7 +2216,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Enhancing Ceilometer polling
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Let's discuss Ceilometer polling and how we can improve it.- S
  upport multiple definitions files- Global cache between pollsters- New pol
  ling definition file https://etherpad.openstack.org/p/mitaka-telemetry-pol
@@ -2227,7 +2227,7 @@ BEGIN:VEVENT
 SUMMARY:Zaqar: Work session
 DTSTART:20160427T213000Z
 DTEND:20160427T221000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Zaqar contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2237,7 +2237,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: tbd
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -2245,7 +2245,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -2255,7 +2255,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Ironic contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2265,7 +2265,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2275,7 +2275,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2285,7 +2285,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Manila contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2295,7 +2295,7 @@ BEGIN:VEVENT
 SUMMARY:Mistral: tbd
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -2303,7 +2303,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron client
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: amotokiEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -2311,7 +2311,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -2319,7 +2319,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2329,7 +2329,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Puppet OpenStack contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2339,7 +2339,7 @@ BEGIN:VEVENT
 SUMMARY:QA: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for QA contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -2349,7 +2349,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2359,7 +2359,7 @@ BEGIN:VEVENT
 SUMMARY:Security: BYOK for core IaaS services
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -2367,7 +2367,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Topic: Dealing with desired_capacity/HealthDriver: QimingDescr
  iption:When creating a cluster we assign a 'desired_capacity' to it. Durin
  g its lifecycle\, the cluster's actual capacity will change to different v
@@ -2380,7 +2380,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2390,7 +2390,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Aodh roadmap & improvements
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Let's discuss Aodh next steps.- Get rid of combination alarms-
   Aodhclient design- CRUD support in Horizon
 LOCATION:Salon E
@@ -2399,7 +2399,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Extending back-end (persistent) storage options
 DTSTART:20160427T222000Z
 DTEND:20160427T230000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Extending back-end (persistent) storage options:      
        https://etherpad.openstack.org/p/trove-newton-summit-extensible-back
  end-storage
@@ -2409,14 +2409,14 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In & Bag / Coat Check
 DTSTART:20160428T133019Z
 DTEND:20160428T233039Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Astara: tbd
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -2424,7 +2424,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2434,7 +2434,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Cinder contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2444,7 +2444,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -2454,7 +2454,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Glance contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2464,7 +2464,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: tbd
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -2472,7 +2472,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:UX / UI 1Discuss improvements to the Horizon UX / UI:- Side na
  vigation (yay/nay?)- Remove "Default" theme and make everything bootstrap-
   Inline editing (yay/nay?)- Cross region view- Network Topology upgrades- 
@@ -2485,7 +2485,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Infrastructure contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -2495,7 +2495,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2505,7 +2505,7 @@ BEGIN:VEVENT
 SUMMARY:Mistral: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Mistral contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -2515,7 +2515,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Development track: future of Neutron architecture
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: ihrachys/rossella_sEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -2523,7 +2523,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: API discoverability and policy
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsCha
  ir: Sean Dague (sdague)Spec links: - Embed policy defaults in code - Disco
  verable policyNotes:    * discuss sdague's proposal on microversion docs  
@@ -2559,7 +2559,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2569,7 +2569,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: tbd
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -2577,7 +2577,7 @@ BEGIN:VEVENT
 SUMMARY:Security: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Security contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2587,7 +2587,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T140000Z
 DTEND:20160428T144000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2597,7 +2597,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T140000Z
 DTEND:20160428T170000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -2617,7 +2617,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T143000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -2637,7 +2637,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2647,7 +2647,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Cinder contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2657,7 +2657,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: tbd
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -2665,7 +2665,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -2675,7 +2675,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Glance contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2685,7 +2685,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: tbd
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -2693,7 +2693,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:UX / UI 2Discuss improvements to the Horizon UX / UI:- Side na
  vigation (yay/nay?)- Remove "Default" theme and make everything bootstrap-
   Inline editing (yay/nay?)- Cross region view- Network Topology upgrades- 
@@ -2706,7 +2706,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Infrastructure contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -2716,7 +2716,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: tbd
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -2724,7 +2724,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2734,7 +2734,7 @@ BEGIN:VEVENT
 SUMMARY:Mistral: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Mistral contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -2744,7 +2744,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: User feedback track: health checking and troubleshooting
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: amullerEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -2752,7 +2752,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: API (continued)
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:API: Policy/Capability Discoverbility and Microversion DocsCha
  ir: Sean Dague (sdague)Spec links: - Embed policy defaults in code - Disco
  verable policyNotes:    * discuss sdague's proposal on microversion docs  
@@ -2788,7 +2788,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -2798,7 +2798,7 @@ BEGIN:VEVENT
 SUMMARY:Security: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Security contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2808,7 +2808,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2818,7 +2818,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Trove Container Support\, and using CEPH for backups
 DTSTART:20160428T145000Z
 DTEND:20160428T153000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Trove Container Support:            https://etherpad.o
  penstack.org/p/trove-newton-summit-container        Implementing CEPH for 
  backups:            https://etherpad.openstack.org/p/trove-newton-summit-c
@@ -2829,7 +2829,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T150000Z
 DTEND:20160428T180000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -2849,7 +2849,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160428T153000Z
 DTEND:20160428T160000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -2857,7 +2857,7 @@ BEGIN:VEVENT
 SUMMARY:Marketplace Open to Attendees
 DTSTART:20160428T153000Z
 DTEND:20160428T193000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Come see the OpenStack Marketplace!
 LOCATION:Level 1 - Marketplace Expo Hall 4
 END:VEVENT
@@ -2865,7 +2865,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Barbican contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2875,7 +2875,7 @@ BEGIN:VEVENT
 SUMMARY:Chef OpenStack: tbd
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -2883,7 +2883,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Documentation contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -2893,7 +2893,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -2903,7 +2903,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Glance contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2913,7 +2913,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: tbd
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -2921,7 +2921,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: tbd
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -2929,7 +2929,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Ironic contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -2939,7 +2939,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -2949,7 +2949,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -2959,7 +2959,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: tbd
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -2967,7 +2967,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: tbd
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -2975,7 +2975,7 @@ BEGIN:VEVENT
 SUMMARY:Mistral: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Mistral contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -2985,7 +2985,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: Cross-project with Cinder
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Discuss cross-project issues between Nova and Cinder.This will
   primarily focus on:* volume multi-attach* updating volume attachment conn
  ector information (for live migrate\, evacuate\, shelve offload)Etherpad w
@@ -2996,7 +2996,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -3006,7 +3006,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Oslo contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3016,7 +3016,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3026,7 +3026,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Making it easier to build Trove guest images
 DTSTART:20160428T160000Z
 DTEND:20160428T164000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:       Making it easier to build guest images:            http
  s://etherpad.openstack.org/p/trove-newton-summit-easier-to-build-images
 LOCATION:MR 406
@@ -3035,7 +3035,7 @@ BEGIN:VEVENT
 SUMMARY:Chef OpenStack: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Chef OpenStack contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -3045,7 +3045,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Documentation contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -3055,7 +3055,7 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Dragonflow Roadmap (moderator: gampel)------------------------
  ------------------------------------       - Roadmap and prioritiez       
  - Deployment and Packaging       - Community efforts
@@ -3065,7 +3065,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3075,7 +3075,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -3083,7 +3083,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Ironic contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3093,7 +3093,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -3103,7 +3103,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3113,7 +3113,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -3121,7 +3121,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -3129,7 +3129,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -3137,7 +3137,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackAnsible contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -3147,7 +3147,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Oslo contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3157,7 +3157,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Puppet OpenStack contributors to discuss
   implementation details and making quick progress over specific issues\, i
  n a small work group environment.
@@ -3167,7 +3167,7 @@ BEGIN:VEVENT
 SUMMARY:QA: tbd
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -3175,7 +3175,7 @@ BEGIN:VEVENT
 SUMMARY:RPM Packaging: Cross-distro (Deb & RPM) packaging discussion
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -3183,7 +3183,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3193,7 +3193,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T165000Z
 DTEND:20160428T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Trove Capabilities API:            https://etherpad.op
  enstack.org/p/trove-newton-summit-capabilities-api        Trove API v2:   
           https://etherpad.openstack.org/p/trove-newton-summit-v2-api
@@ -3203,28 +3203,28 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 4
 DTSTART:20160428T173019Z
 DTEND:20160428T183059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 4
 DTSTART:20160428T173019Z
 DTEND:20160428T183059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 4 - Salon C
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch - Day 4
 DTSTART:20160428T173019Z
 DTEND:20160428T183059Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 1 - Expo Hall 5
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T180000Z
 DTEND:20160428T210000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -3244,7 +3244,7 @@ BEGIN:VEVENT
 SUMMARY:Chef OpenStack: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Chef OpenStack contributors to discuss i
  mplementation details and making quick progress over specific issues\, in 
  a small work group environment.
@@ -3254,7 +3254,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -3262,7 +3262,7 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Pub-Sub (moderator: gampel)-------------      Pub Sub event re
  liability      Pub Sub Controller to Controller use cases requirements    
     Port status       Multicast application and more 
@@ -3272,7 +3272,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Fuel contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3282,7 +3282,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3292,7 +3292,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -3302,7 +3302,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Kolla contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3312,7 +3312,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -3320,7 +3320,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Manila contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3330,7 +3330,7 @@ BEGIN:VEVENT
 SUMMARY:Murano: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -3338,7 +3338,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -3346,7 +3346,7 @@ BEGIN:VEVENT
 SUMMARY:Packaging deb: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Packaging deb contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -3356,7 +3356,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Sahara contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3366,7 +3366,7 @@ BEGIN:VEVENT
 SUMMARY:SearchLight: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -3374,7 +3374,7 @@ BEGIN:VEVENT
 SUMMARY:Stable maint: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -3382,7 +3382,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Ceilometer splitting\, the next steps.Discussion about what is
   going to be split next in Ceilometer\, like we did with alarming and Aodh
  .
@@ -3392,7 +3392,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: tbd
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -3400,7 +3400,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T183000Z
 DTEND:20160428T191000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Improving code modularity betweek guests and images:  
            https://etherpad.openstack.org/p/trove-newton-summit-modularity-
  guest-image
@@ -3410,7 +3410,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T183000Z
 DTEND:20160428T213000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -3430,7 +3430,7 @@ BEGIN:VEVENT
 SUMMARY:Certified OpenStack Administrator Exam
 DTSTART:20160428T190000Z
 DTEND:20160428T220000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Be among the first to demonstrate your OpenStack expertise wit
  h the new Certified OpenStack Administrator exam offered by the OpenStack 
  Foundation.Testing will take place alongside the workshops and intensive t
@@ -3450,7 +3450,7 @@ BEGIN:VEVENT
 SUMMARY:Dragonflow: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:ML2 and Service topology injection (moderator: gsagie)--------
  -----------------------------------------  - ML2 support  - Service chaini
  ng and topology injection
@@ -3460,7 +3460,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3470,7 +3470,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -3480,7 +3480,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -3488,7 +3488,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Manila contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3498,7 +3498,7 @@ BEGIN:VEVENT
 SUMMARY:Murano: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Murano contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3508,7 +3508,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -3516,7 +3516,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Oslo contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3526,7 +3526,7 @@ BEGIN:VEVENT
 SUMMARY:QA: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 400
 END:VEVENT
@@ -3534,7 +3534,7 @@ BEGIN:VEVENT
 SUMMARY:Rally: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -3542,7 +3542,7 @@ BEGIN:VEVENT
 SUMMARY:RPM Packaging: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for RPM Packaging contributors to discuss im
  plementation details and making quick progress over specific issues\, in a
   small work group environment.
@@ -3552,7 +3552,7 @@ BEGIN:VEVENT
 SUMMARY:SearchLight: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for SearchLight contributors to discuss impl
  ementation details and making quick progress over specific issues\, in a s
  mall work group environment.
@@ -3562,7 +3562,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3572,7 +3572,7 @@ BEGIN:VEVENT
 SUMMARY:Tacker: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -3580,7 +3580,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Let's talk about documentation.Currently\, the doc is split an
  d managed differently in all telemetry projects. Let's try to bring all of
   that to a better state and unify a bit our policy.
@@ -3590,7 +3590,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -3598,7 +3598,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Work session
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:        Trove Superconductor:            https://etherpad.open
  stack.org/p/trove-newton-summit-superconductor
 LOCATION:MR 415A
@@ -3607,7 +3607,7 @@ BEGIN:VEVENT
 SUMMARY:Zaqar: tbd
 DTSTART:20160428T192000Z
 DTEND:20160428T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 406
 END:VEVENT
@@ -3615,7 +3615,7 @@ BEGIN:VEVENT
 SUMMARY:App Catalog: tbd
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -3623,7 +3623,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Bring Your Own Key
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Bring your own key is a common feature requested by cloud cust
  omers. Customers are requesting this feature to be compliant with specific
  ations such as HIPAA and NISTSP 800-57. This design session will discuss t
@@ -3635,7 +3635,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3645,7 +3645,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Keystone contributors to discuss impleme
  ntation details and making quick progress over specific issues\, in a smal
  l work group environment.
@@ -3655,7 +3655,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: tbd
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon B
 END:VEVENT
@@ -3663,7 +3663,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Manila contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3673,7 +3673,7 @@ BEGIN:VEVENT
 SUMMARY:Murano: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Murano contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3683,7 +3683,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -3691,7 +3691,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackClient: tbd
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -3699,7 +3699,7 @@ BEGIN:VEVENT
 SUMMARY:QA: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for QA contributors to discuss implementatio
  n details and making quick progress over specific issues\, in a small work
   group environment.
@@ -3709,7 +3709,7 @@ BEGIN:VEVENT
 SUMMARY:Rally: tbd
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -3717,7 +3717,7 @@ BEGIN:VEVENT
 SUMMARY:SearchLight: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for SearchLight contributors to discuss impl
  ementation details and making quick progress over specific issues\, in a s
  mall work group environment.
@@ -3727,7 +3727,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3737,7 +3737,7 @@ BEGIN:VEVENT
 SUMMARY:Tacker: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Tacker contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3747,7 +3747,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Let's tackle some of the items for Ceilometer/Aodh events mana
  gement.- Event alarm RBAC- Multiple worker event evaluation
 LOCATION:MR 410
@@ -3756,7 +3756,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for TripleO contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -3766,7 +3766,7 @@ BEGIN:VEVENT
 SUMMARY:Zaqar: Work session
 DTSTART:20160428T201000Z
 DTEND:20160428T205000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Zaqar contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3776,7 +3776,7 @@ BEGIN:VEVENT
 SUMMARY:Break - Lounges and Marketplace Expo
 DTSTART:20160428T205000Z
 DTEND:20160428T211000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Break - Lounges and Marketplace Expo
 LOCATION:Austin Convention Center
 END:VEVENT
@@ -3784,7 +3784,7 @@ BEGIN:VEVENT
 SUMMARY:App Catalog: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for App Catalog contributors to discuss impl
  ementation details and making quick progress over specific issues\, in a s
  mall work group environment.
@@ -3794,7 +3794,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Supporting Key Management Tiers of Service
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:There are several features that now incorporate encryption. Ke
  y management is crucial to the success of those features. The current solu
  tion for key management is to use asingle key manager for an OpenStack dep
@@ -3811,7 +3811,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3821,7 +3821,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:AngularJS in NewtonDiscuss current status of Angular in Horizo
  n:- Documentation- Integration tests- Registry next steps- Customisation- 
  Inevitable Searchlight demohttps://etherpad.openstack.org/p/horizon-newton
@@ -3832,7 +3832,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: tbd
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Kuryr Road map and Priorities (moderator: apuimedo)Users and D
  eployment use cases 
 LOCATION:MR 408
@@ -3841,7 +3841,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Magnum contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3851,7 +3851,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: User feedback track: end user and operator pain points
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: carl_baldwinEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -3859,7 +3859,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -3867,7 +3867,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackClient: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for OpenStackClient contributors to discuss 
  implementation details and making quick progress over specific issues\, in
   a small work group environment.
@@ -3877,7 +3877,7 @@ BEGIN:VEVENT
 SUMMARY:Oslo: tbd
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon D
 END:VEVENT
@@ -3885,7 +3885,7 @@ BEGIN:VEVENT
 SUMMARY:Rally: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Rally contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3895,7 +3895,7 @@ BEGIN:VEVENT
 SUMMARY:Solum: tbd
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon E
 END:VEVENT
@@ -3903,7 +3903,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3913,7 +3913,7 @@ BEGIN:VEVENT
 SUMMARY:Tacker: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Tacker contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -3923,7 +3923,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Gnocchi\, the next steps.Let's take some time to discuss where
   the project is\, what it's solving currently\, and what it's gonna solve 
  next.Feedback welcome!
@@ -3933,7 +3933,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for TripleO contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -3943,7 +3943,7 @@ BEGIN:VEVENT
 SUMMARY:Zaqar: Work session
 DTSTART:20160428T211000Z
 DTEND:20160428T215000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Zaqar contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -3953,7 +3953,7 @@ BEGIN:VEVENT
 SUMMARY:App Catalog: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for App Catalog contributors to discuss impl
  ementation details and making quick progress over specific issues\, in a s
  mall work group environment.
@@ -3963,7 +3963,7 @@ BEGIN:VEVENT
 SUMMARY:CloudKitty: tbd
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:MR 408
 END:VEVENT
@@ -3971,7 +3971,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Heat contributors to discuss implementat
  ion details and making quick progress over specific issues\, in a small wo
  rk group environment.
@@ -3981,7 +3981,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Newton Priorities SessionDiscuss and order our priorities for 
  the Newton release cyclehttps://etherpad.openstack.org/p/horizon-newton-pr
  iorities
@@ -3991,7 +3991,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Kuryr Integration with Mesos and Storage (moderator: fawadkhal
  iq\, gsagie\, apuimedo)
 LOCATION:MR 414
@@ -4000,7 +4000,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Magnum contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -4010,7 +4010,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Community track: stadium evolution
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:TBDSession chair: armaxEtherpad
 LOCATION:Salon B
 END:VEVENT
@@ -4018,7 +4018,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: tbd
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:tbd
 LOCATION:Salon A
 END:VEVENT
@@ -4026,7 +4026,7 @@ BEGIN:VEVENT
 SUMMARY:Rally: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Rally contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -4036,7 +4036,7 @@ BEGIN:VEVENT
 SUMMARY:Release Management: Retrospective and Planning Session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:We will be reviewing the changes we made during Mitaka and gat
  hering feedback about what went well and what needs more work. Then we wil
  l go over additional changes already planned for Newton.https://etherpad.o
@@ -4047,7 +4047,7 @@ BEGIN:VEVENT
 SUMMARY:Solum: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Solum contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -4057,7 +4057,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Swift contributors to discuss implementa
  tion details and making quick progress over specific issues\, in a small w
  ork group environment.
@@ -4067,7 +4067,7 @@ BEGIN:VEVENT
 SUMMARY:Tacker: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for Tacker contributors to discuss implement
  ation details and making quick progress over specific issues\, in a small 
  work group environment.
@@ -4077,7 +4077,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Discussion of reference architecture of the Telemetry stack. B
  ased on benchmarks results from gordc and llu.
 LOCATION:MR 410
@@ -4086,7 +4086,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: Work session
 DTSTART:20160428T220000Z
 DTEND:20160428T224000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Work sessions are for TripleO contributors to discuss implemen
  tation details and making quick progress over specific issues\, in a small
   work group environment.
@@ -4096,7 +4096,7 @@ BEGIN:VEVENT
 SUMMARY:Registration Check-In & Bag / Coat Check
 DTSTART:20160429T133019Z
 DTEND:20160429T170000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Attendee registration and check in.
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
@@ -4104,7 +4104,7 @@ BEGIN:VEVENT
 SUMMARY:Astara: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Astara contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Boardroom 401
@@ -4113,7 +4113,7 @@ BEGIN:VEVENT
 SUMMARY:Barbican: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Barbican contributors meetup is a informal gathering of th
  e project contributors\, with an open agenda.
 LOCATION:MR 417B
@@ -4122,7 +4122,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Cinder contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:MR 412
@@ -4131,7 +4131,7 @@ BEGIN:VEVENT
 SUMMARY:Designate: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Designate contributors meetup is a informal gathering of t
  he project contributors\, with an open agenda.
 LOCATION:MR 416A
@@ -4140,7 +4140,7 @@ BEGIN:VEVENT
 SUMMARY:Freezer: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Freezer contributors meetup is a informal gathering of the
   project contributors\, with an open agenda.
 LOCATION:Boardroom 403
@@ -4149,7 +4149,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Fuel contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.
 LOCATION:Salon D
@@ -4158,7 +4158,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Glance contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon A2
@@ -4167,7 +4167,7 @@ BEGIN:VEVENT
 SUMMARY:Horizon: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Horizon contributors meetup is a informal gathering of the
   project contributors\, with an open agenda.Click here for details on the 
  meetup agenda.
@@ -4177,7 +4177,7 @@ BEGIN:VEVENT
 SUMMARY:I18N: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The I18N contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.
 LOCATION:MR 416B
@@ -4186,7 +4186,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Infra/QA Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Infrastructure and QA contributors meetup is an informal g
  athering of the project contributors\, with an open agenda.
 LOCATION:MR 404
@@ -4195,7 +4195,7 @@ BEGIN:VEVENT
 SUMMARY:Ironic: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Ironic contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:MR 402
@@ -4204,7 +4204,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Keystone contributors meetup is a informal gathering of th
  e project contributors\, with an open agenda.
 LOCATION:MR 410
@@ -4213,7 +4213,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Kolla contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:Salon B2
@@ -4222,7 +4222,7 @@ BEGIN:VEVENT
 SUMMARY:Kuryr: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Kuryr contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:MR 417A
@@ -4231,7 +4231,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Magnum contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon B
@@ -4240,7 +4240,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Neutron contributors meetup is a informal gathering of the
   project contributors\, with an open agenda.Click here for details on the 
  meetup agenda.
@@ -4250,7 +4250,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Nova contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.Click here for details on the mee
  tup agenda.
@@ -4260,7 +4260,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackAnsible: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The OpenStackAnsible contributors meetup is a informal gatheri
  ng of the project contributors\, with an open agenda.
 LOCATION:MR 415A
@@ -4269,7 +4269,7 @@ BEGIN:VEVENT
 SUMMARY:Puppet OpenStack: Puppet / Murano Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Puppet and Murano contributors meetup is an informal gathe
  ring of the project contributors\, with an open agenda.
 LOCATION:MR 414
@@ -4278,7 +4278,7 @@ BEGIN:VEVENT
 SUMMARY:Sahara: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Sahara contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon D2
@@ -4287,7 +4287,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Swift contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:Salon A
@@ -4296,7 +4296,7 @@ BEGIN:VEVENT
 SUMMARY:Trove: Contributors meetup
 DTSTART:20160429T140000Z
 DTEND:20160429T173000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Trove contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.Click here for details on the me
  etup agenda.
@@ -4306,7 +4306,7 @@ BEGIN:VEVENT
 SUMMARY:Break
 DTSTART:20160429T153000Z
 DTEND:20160429T155000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:.
 LOCATION:Lounges
 END:VEVENT
@@ -4314,7 +4314,7 @@ BEGIN:VEVENT
 SUMMARY:Bag/ Coat Check
 DTSTART:20160429T170000Z
 DTEND:20160429T200000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:Baggage and coat check for attendees.
 LOCATION:Level 1 - Solar Atrium
 END:VEVENT
@@ -4322,14 +4322,14 @@ BEGIN:VEVENT
 SUMMARY:Lunch - Day 5
 DTSTART:20160429T172000Z
 DTEND:20160429T181900Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 LOCATION:Level 4 - Salon C
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Astara: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Astara contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Boardroom 401
@@ -4338,7 +4338,7 @@ BEGIN:VEVENT
 SUMMARY:Cinder: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Cinder contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:MR 412
@@ -4347,7 +4347,7 @@ BEGIN:VEVENT
 SUMMARY:Documentation: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Documentation contributors meetup is a informal gathering 
  of the project contributors\, with an open agenda.
 LOCATION:MR 414
@@ -4356,7 +4356,7 @@ BEGIN:VEVENT
 SUMMARY:Fuel: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Fuel contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.
 LOCATION:Salon D
@@ -4365,7 +4365,7 @@ BEGIN:VEVENT
 SUMMARY:Glance: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Glance contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon A2
@@ -4374,7 +4374,7 @@ BEGIN:VEVENT
 SUMMARY:Heat: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Heat contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.
 LOCATION:MR 408
@@ -4383,7 +4383,7 @@ BEGIN:VEVENT
 SUMMARY:Infrastructure: Infra/QA Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Infrastructure and QA contributors meetup is an informal g
  athering of the project contributors\, with an open agenda.
 LOCATION:MR 404
@@ -4392,7 +4392,7 @@ BEGIN:VEVENT
 SUMMARY:Keystone: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Keystone contributors meetup is a informal gathering of th
  e project contributors\, with an open agenda.
 LOCATION:MR 410
@@ -4401,7 +4401,7 @@ BEGIN:VEVENT
 SUMMARY:Kolla: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Kolla contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:Salon B2
@@ -4410,7 +4410,7 @@ BEGIN:VEVENT
 SUMMARY:Magnum: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Magnum contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon B
@@ -4419,7 +4419,7 @@ BEGIN:VEVENT
 SUMMARY:Manila: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Manila contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:Salon D2
@@ -4428,7 +4428,7 @@ BEGIN:VEVENT
 SUMMARY:Neutron: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Neutron contributors meetup is a informal gathering of the
   project contributors\, with an open agenda.Click here for details on the 
  meetup agenda.
@@ -4438,7 +4438,7 @@ BEGIN:VEVENT
 SUMMARY:Nova: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Nova contributors meetup is a informal gathering of the pr
  oject contributors\, with an open agenda.Click here for details on the mee
  tup agenda.
@@ -4448,7 +4448,7 @@ BEGIN:VEVENT
 SUMMARY:OpenStackClient: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The OpenStackClient contributors meetup is a informal gatherin
  g of the project contributors\, with an open agenda.
 LOCATION:MR 416A
@@ -4457,7 +4457,7 @@ BEGIN:VEVENT
 SUMMARY:Release Management: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Release Management contributors meetup is a informal gathe
  ring of the project contributors\, with an open agenda.Click here for deta
  ils on the meetup agenda.
@@ -4467,7 +4467,7 @@ BEGIN:VEVENT
 SUMMARY:Security: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Security contributors meetup is a informal gathering of th
  e project contributors\, with an open agenda.
 LOCATION:MR 416B
@@ -4476,7 +4476,7 @@ BEGIN:VEVENT
 SUMMARY:Senlin: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Senlin contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:MR 415B
@@ -4485,7 +4485,7 @@ BEGIN:VEVENT
 SUMMARY:Swift: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Swift contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:Salon A
@@ -4494,7 +4494,7 @@ BEGIN:VEVENT
 SUMMARY:Tacker: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Tacker contributors meetup is a informal gathering of the 
  project contributors\, with an open agenda.
 LOCATION:MR 417B
@@ -4503,7 +4503,7 @@ BEGIN:VEVENT
 SUMMARY:Telemetry: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Telemetry contributors meetup is a informal gathering of t
  he project contributors\, with an open agenda.
 LOCATION:MR 402
@@ -4512,7 +4512,7 @@ BEGIN:VEVENT
 SUMMARY:TripleO: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The TripleO contributors meetup is a informal gathering of the
   project contributors\, with an open agenda.
 LOCATION:MR 415A
@@ -4521,7 +4521,7 @@ BEGIN:VEVENT
 SUMMARY:Zaqar: Contributors meetup
 DTSTART:20160429T190000Z
 DTEND:20160429T223000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:The Zaqar contributors meetup is a informal gathering of the p
  roject contributors\, with an open agenda.
 LOCATION:MR 417A
@@ -4530,7 +4530,7 @@ BEGIN:VEVENT
 SUMMARY:Break
 DTSTART:20160429T204000Z
 DTEND:20160429T210000Z
-DTSTAMP:20160410T122902Z
+DTSTAMP:20160410T124649Z
 DESCRIPTION:.
 LOCATION:Lounges
 END:VEVENT
